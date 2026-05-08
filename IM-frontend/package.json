@@ -1,0 +1,14 @@
+{
+  "name": "IM-frontend",
+  "version": "1.0.0",
+  "description": "IM Platform Frontend",
+  "main": "main.js",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}

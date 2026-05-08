@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 编辑资料</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: start;
+      padding: 20px;
+    }
+
+    .edit-container {
+      width: 100%;
+      max-width: 420px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+    }
+
+    .header {
+      padding: 20px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      background-color: #ebe6ff;
+    }
+
+    .profile-edit-section {
+      padding: 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .avatar-preview {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      border: 3px solid #dcd2ff;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .avatar-preview::after {
+      content: '📷';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 50%;
+      width: 30px;
+      height: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      color: white;
+      transition: background 0.3s ease;
+    }
+
+    .avatar-preview:hover::after {
+      background: rgba(0, 0, 0, 0.7);
+    }
+
+    label.edit-label {
+      display: block;
+      font-size: 15px;
+      color: #555;
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    input.edit-input,
+    textarea.edit-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+      resize: none;
+    }
+
+    input.edit-input:focus,
+    textarea.edit-input:focus {
+      border-color: #a691ff;
+      box-shadow: 0 0 0 2px rgba(166, 145, 255, 0.2);
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .save-btn {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      text-align: center;
+      background-color: #a691ff;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .save-btn:hover {
+      background-color: #8e76e5;
+    }
+
+    .logout-btn {
+      display: block;
+      width: 90%;
+      margin: 20px auto;
+      padding: 14px;
+      text-align: center;
+      font-size: 16px;
+      color: #a691ff;
+      border: 1px solid #dcd2ff;
+      border-radius: 10px;
+      background: white;
+      transition: background 0.3s ease;
+    }
+
+    .logout-btn:hover {
+      background: #ebe6ff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="edit-container">
+
+  <!-- 标题 -->
+  <div class="header">编辑个人资料</div>
+
+  <!-- 头像编辑 -->
+  <div class="profile-edit-section" style="text-align: center;">
+    <div class="avatar-preview" title="点击更换头像"></div>
+    <p style="text-align: center; color: #888; font-size: 14px;">点击头像上传新图片</p>
+  </div>
+
+  <!-- 昵称输入 -->
+  <div class="profile-edit-section">
+    <label class="edit-label">昵称</label>
+    <input type="text" class="edit-input" placeholder="请输入新的昵称" value="张三" />
+  </div>
+
+  <!-- 个性签名 -->
+  <div class="profile-edit-section">
+    <label class="edit-label">个性签名</label>
+    <textarea class="edit-input" rows="3" placeholder="一句话介绍自己...">热爱生活，喜欢写代码</textarea>
+  </div>
+
+  <!-- 保存按钮 -->
+  <div class="profile-edit-section">
+    <button class="save-btn">保存更改</button>
+  </div>
+
+  <!-- 可选退出登录 -->
+  <div class="profile-edit-section">
+    <button class="logout-btn">← 返回我的页面</button>
+  </div>
+
+</div>
+
+</body>
+</html>

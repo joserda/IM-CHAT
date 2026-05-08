@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 群设置</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: start;
+      padding: 20px;
+    }
+
+    .group-container {
+      width: 100%;
+      max-width: 420px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 标题栏 */
+    .header {
+      background: #ebe6ff;
+      padding: 20px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      border-bottom: 1px solid #eee;
+    }
+
+    /* 群信息区域 */
+    .group-info {
+      padding: 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .group-name {
+      font-size: 17px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    .group-description {
+      font-size: 14px;
+      color: #777;
+    }
+
+    .group-avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      background-image: url('../icons/icon_group_chat.png');
+      background-size: cover;
+      background-position: center;
+      float: left;
+      margin-right: 16px;
+      transition: all 0.2s ease;
+    }
+
+    .group-avatar:hover {
+      transform: scale(1.05);
+    }
+
+    /* 成员列表样式 */
+    .setting-section {
+      padding: 20px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .member-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #f5f5f5;
+    }
+
+    .member-item:last-child {
+      border-bottom: none;
+    }
+
+    .member-details {
+      display: flex;
+      align-items: center;
+      flex: 1;
+    }
+
+    .member-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #ccc;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+      margin-right: 12px;
+    }
+
+    .member-name {
+      font-size: 15px;
+      color: #333;
+    }
+
+    .member-role {
+      font-size: 12px;
+      color: #999;
+      margin-left: 6px;
+    }
+
+    /* 踢出/添加按钮 */
+    .kick-btn {
+      padding: 6px 12px;
+      font-size: 14px;
+      color: white;
+      background-color: #c4b5ff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .kick-btn:hover {
+      background-color: #a691ff;
+    }
+
+    .add-member-icon {
+      font-size: 28px;
+      color: #a691ff;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .add-member-icon:hover {
+      transform: scale(1.1);
+    }
+
+    /* 底部操作按钮 */
+    .bottom-actions {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .action-btn {
+      width: 100%;
+      padding: 14px;
+      text-align: center;
+      background-color: #a691ff;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .action-btn:hover {
+      background-color: #8e76e5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="group-container">
+
+  <!-- 页面标题 -->
+  <div class="header">群聊设置</div>
+
+  <!-- 群基本信息 -->
+  <div class="group-info">
+    <div style="display: flex; align-items: center;">
+      <div class="group-avatar"></div>
+      <div>
+        <div class="group-name">测试群 A</div>
+        <div class="group-description">这是一个测试聊天群，欢迎加入！</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 成员列表 -->
+  <div class="setting-section">
+    <h3>群成员</h3>
+
+    <!-- 群主自己 -->
+    <div class="member-item">
+      <div class="member-details">
+        <div class="member-avatar"></div>
+        <span class="member-name">张三</span>
+        <span class="member-role">👑 群主</span>
+      </div>
+      <button class="kick-btn" disabled disabled>—</button>
+    </div>
+
+    <!-- 成员 1 -->
+    <div class="member-item">
+      <div class="member-details">
+        <div class="member-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+        <span class="member-name">李四</span>
+      </div>
+      <button class="kick-btn" @click="kickMember">踢出群聊</button>
+    </div>
+
+    <!-- 成员 2 -->
+    <div class="member-item">
+      <div class="member-details">
+        <div class="member-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+        <span class="member-name">王五</span>
+      </div>
+      <button class="kick-btn" @click="kickMember">踢出群聊</button>
+    </div>
+
+    <!-- 成员 3 -->
+    <div class="member-item">
+      <div class="member-details">
+        <div class="member-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+        <span class="member-name">赵六</span>
+      </div>
+      <button class="kick-btn" @click="kickMember">踢出群聊</button>
+    </div>
+
+  </div>
+
+  <!-- 添加好友功能 -->
+  <div class="setting-section">
+    <h3>添加新成员</h3>
+    <div style="display: flex; justify-content: center; margin-top: 10px;">
+      <div class="add-member-icon" title="添加新成员">🧑‍🤝‍🧑</div>
+    </div>
+  </div>
+
+  <!-- 底部操作按钮 -->
+  <div class="bottom-actions">
+    <button class="action-btn" @click="leaveGroup">退出群聊</button>
+  </div>
+
+</div>
+
+</body>
+</html>

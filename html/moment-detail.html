@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 动态详情</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 顶部导航栏 */
+    .navbar {
+      background-color: white;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      z-index: 1000;
+    }
+
+    .nav-left,
+    .nav-right {
+      font-size: 16px;
+      color: #a691ff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .nav-left:hover,
+    .nav-right:hover {
+      opacity: 0.8;
+    }
+
+    .nav-title {
+      flex: 1;
+      text-align: center;
+      font-size: 18px;
+      color: #333;
+    }
+
+    /* 动态卡片 */
+    .moment-card {
+      background: white;
+      padding: 20px;
+      margin-bottom: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .moment-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+      position: relative;
+    }
+
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+      margin-right: 12px;
+    }
+
+    .like-button {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: transparent;
+      border: none;
+      font-size: 20px;
+      color: #aaa;
+      cursor: pointer;
+      transition: color 0.3s ease;
+      margin-left: auto;
+    }
+
+    .like-button.liked {
+      color: #a691ff;
+    }
+
+    .username {
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .post-time {
+      font-size: 12px;
+      color: #999;
+      margin-top: 4px;
+    }
+
+    .content {
+      font-size: 15px;
+      color: #555;
+      margin-top: 10px;
+    }
+
+    .moment-image {
+      width: 100%;
+      height: auto;
+      margin-top: 12px;
+      border-radius: 12px;
+    }
+
+    /* 中间交互按钮条 */
+    .action-tabbar {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      padding: 12px 0;
+      background-color: white;
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .action-tab {
+      flex: 1;
+      text-align: center;
+      font-size: 14px;
+      color: #888;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .action-tab.like {
+      color: #a691ff;
+    }
+
+    .action-tab.comment {
+      color: #333;
+    }
+
+    .action-tab.share {
+      color: #777;
+    }
+
+    /* 内容切换容器 */
+    .detail-container {
+      flex: 1;
+      overflow-y: auto;
+      background-color: #f4f4fc;
+      padding: 16px;
+    }
+
+    .section {
+      display: none;
+      animation: fadeIn 0.3s ease-in-out;
+    }
+
+    .section.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* 用户列表项 */
+    .user-list-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .user-avatar {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .user-name {
+      font-size: 15px;
+      color: #333;
+    }
+
+    /* 评论输入框 */
+    .comment-input-area {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 20px;
+      background: white;
+      position: sticky;
+      bottom: 0;
+      border-top: 1px solid #eee;
+      z-index: 999;
+    }
+
+    .comment-input {
+      flex: 1;
+      padding: 10px 12px;
+      border: 1px solid #ddd;
+      border-radius: 20px;
+      font-size: 14px;
+      outline: none;
+      background-color: #f9f9ff;
+    }
+
+    .comment-input:focus {
+      border-color: #a691ff;
+      box-shadow: 0 0 0 2px rgba(166, 145, 255, 0.2);
+    }
+
+    .send-btn {
+      padding: 10px 14px;
+      background-color: #a691ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .send-btn:hover {
+      background-color: #8e76e5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <div class="nav-left" onclick="goBack()">← 返回</div>
+  <div class="nav-title">动态详情</div>
+  <div class="nav-right" onclick="shareMoment()">🔁 转发</div>
+</div>
+
+<!-- 动态内容 -->
+<div class="moment-card">
+  <div class="moment-header">
+    <div class="avatar"></div>
+    <div class="user-info">
+        <div class="username">张三</div>
+        <div class="post-time">刚刚</div>
+      </div>
+    <button class="like-button" id="likeBtn" onclick="toggleLike()">❤️</button>
+    
+  </div>
+  <div class="content">
+    这是我前几天写的代码，感觉好像还能优化一下，大家怎么看？
+  </div>
+  <img src="../icons/icon_gallery.png" class="moment-image" alt="动态配图" />
+</div>
+
+<!-- 中间标签切换栏 -->
+<div class="action-tabbar">
+  <div class="action-tab like" onclick="switchTab('like')">❤️ 点赞 <span id="likeCount">12</span></div>
+  <div class="action-tab comment active" onclick="switchTab('comment')">💬 评论 5</div>
+  <div class="action-tab share" onclick="switchTab('share')">🔁 转发</div>
+</div>
+
+<!-- 切换内容区域 -->
+<div class="detail-container">
+
+  <!-- 默认激活：评论区 -->
+  <div id="commentSection" class="section active">
+    <h3 style="font-size:16px; color:#555; margin-bottom: 16px;">所有评论</h3>
+
+    <!-- 示例评论 -->
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">李四：</div>
+      <div>这个逻辑可以提取到 service 层，这样 controller 更干净。</div>
+    </div>
+
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">王五：</div>
+      <div>不错，可读性提高了不少～</div>
+    </div>
+
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">赵六：</div>
+      <div>建议加上单元测试覆盖 😄</div>
+    </div>
+  </div>
+
+  <!-- 点赞人列表 -->
+  <div id="likeSection" class="section">
+    <h3 style="font-size:16px; color:#555; margin-bottom: 16px;">点赞的人</h3>
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">李四</div>
+    </div>
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">王五</div>
+    </div>
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">赵六</div>
+    </div>
+  </div>
+
+  <!-- 转发记录 -->
+  <div id="shareSection" class="section">
+    <h3 style="font-size:16px; color:#555; margin-bottom: 16px;">转发动态</h3>
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">Tom</div>
+      <div style="color:#777; margin-left:10px;">分享了这条动态</div>
+    </div>
+    <div class="user-list-item">
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">Jerry</div>
+      <div style="color:#777; margin-left:10px;">转发到自己的朋友圈</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- 评论输入框 -->
+<div class="comment-input-area">
+  <input type="text" class="comment-input" placeholder="写下你的评论..." />
+  <button class="send-btn" onclick="submitComment()">发送</button>
+</div>
+
+<script>
+  // 返回上一页
+  function goBack() {
+    window.history.back();
+  }
+
+  // 转发动态
+  function shareMoment() {
+    alert('已转发动态！');
+  }
+
+  // 点赞功能
+  let liked = false;
+
+  function toggleLike() {
+    const btn = document.getElementById('likeBtn');
+    const count = document.getElementById('likeCount');
+
+    liked = !liked;
+    if (liked) {
+      btn.classList.add('liked');
+      btn.innerHTML = '❤️';
+      count.innerText = parseInt(count.innerText) + 1;
+    } else {
+      btn.classList.remove('liked');
+      btn.innerHTML = '❤️';
+      count.innerText = parseInt(count.innerText) - 1;
+    }
+
+    // 更新 tabbar 图标状态
+    switchTab('like');
+  }
+
+  // 切换 tab
+  function switchTab(tab) {
+    document.querySelectorAll('.action-tab').forEach(btn => btn.classList.remove('active'));
+    document.querySelector(`.action-tab.${tab}`).classList.add('active');
+
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+    document.getElementById(`${tab}Section`).classList.add('active');
+  }
+
+  // 提交新评论
+  function submitComment() {
+    const input = document.querySelector('.comment-input');
+    const content = input.value.trim();
+    if (!content) return;
+
+    const newComment = document.createElement('div');
+    newComment.className = 'user-list-item';
+
+    newComment.innerHTML = `
+      <div class="user-avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="user-name">你：</div>
+      <div>${content}</div>
+    `;
+
+    document.getElementById('commentSection').appendChild(newComment);
+    input.value = '';
+  }
+
+  // 页面加载时默认显示评论区
+  window.onload = () => switchTab('comment');
+</script>
+
+</body>
+</html>

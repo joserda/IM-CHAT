@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 朋友圈</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 导航栏 */
+    .navbar {
+      background-color: white;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      z-index: 1000;
+    }
+
+    .nav-left,
+    .nav-right {
+      font-size: 16px;
+      color: #a691ff;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .nav-left:hover,
+    .nav-right:hover {
+      color: #8e76e5;
+    }
+
+    .nav-title {
+      flex: 1;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    /* 标签栏 */
+    .tabbar {
+      display: flex;
+      justify-content: space-around;
+      background: white;
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .tab-item {
+      font-size: 15px;
+      color: #777;
+      padding: 8px 16px;
+      border-radius: 20px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .tab-item.active {
+      color: #a691ff;
+      font-weight: bold;
+      background-color: #f0f0ff;
+    }
+
+    /* 动态卡片 */
+    .moments-container {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+    }
+
+    .moment-card {
+      background: white;
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    }
+
+    .moment-header {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 12px;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .username {
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .content {
+      font-size: 15px;
+      color: #555;
+      margin-top: 8px;
+    }
+
+    .moment-image {
+      width: 100%;
+      height: auto;
+      border-radius: 12px;
+      margin-top: 12px;
+    }
+
+    .actions {
+      margin-top: 12px;
+      display: flex;
+      gap: 16px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    .action-btn {
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .action-btn.like {
+      color: #a691ff;
+    }
+
+    .action-btn.comment {
+      color: #333;
+    }
+
+    .action-btn.share {
+      color: #777;
+    }
+
+    .post-time {
+      font-size: 12px;
+      color: #aaa;
+      margin-top: 8px;
+    }
+
+    /* 发布按钮 */
+    .floating-btn {
+      position: fixed;
+      bottom: 80px;
+      right: 20px;
+      width: 56px;
+      height: 56px;
+      background-color: #a691ff;
+      color: white;
+      border-radius: 50%;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      z-index: 999;
+      cursor: pointer;
+    }
+
+    .floating-btn:hover {
+      background-color: #8e76e5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <div class="nav-left" onclick="goBack()">← 返回</div>
+  <div class="nav-title">朋友圈</div>
+  <div class="nav-right" onclick="goToMyMoments()">我的动态</div>
+</div>
+
+<!-- 切换标签 -->
+<div class="tabbar">
+  <button type="button" class="tab-item active" onclick="switchTab(this)">全部动态</button>
+  <button type="button" class="tab-item" onclick="switchTab(this)">我发布的</button>
+</div>
+
+<!-- 动态流容器 -->
+<div class="moments-container">
+
+  <!-- 示例动态 1 -->
+  <div class="moment-card">
+    <div class="moment-header">
+      <div class="avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="username">张三</div>
+    </div>
+    <div class="content">今天天气真好，适合写代码 😄</div>
+    <img src="../icons/icon_gallery.png" class="moment-image" alt="动态图片" />
+    <div class="actions">
+      <span class="action-btn like">❤️ 点赞 12</span>
+      <span class="action-btn comment">💬 评论 5</span>
+      <span class="action-btn share">🔁 转发</span>
+    </div>
+    <div class="post-time">刚刚</div>
+  </div>
+
+  <!-- 示例动态 2 -->
+  <div class="moment-card">
+    <div class="moment-header">
+      <div class="avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="username">李四</div>
+    </div>
+    <div class="content">我们一起去吃火锅吧！</div>
+    <div class="actions">
+      <span class="action-btn like">❤️ 点赞 7</span>
+      <span class="action-btn comment">💬 评论 3</span>
+      <span class="action-btn share">🔁 转发</span>
+    </div>
+    <div class="post-time">10分钟前</div>
+  </div>
+
+  <!-- 示例动态 3 -->
+  <div class="moment-card">
+    <div class="moment-header">
+      <div class="avatar" style="background-image: url('../icons/icon_person_profile.png');"></div>
+      <div class="username">王五</div>
+    </div>
+    <div class="content">新的项目上线啦～大家多多支持！✨</div>
+    <img src="../icons/icon_gallery.png" class="moment-image" alt="动态图片" />
+    <div class="actions">
+      <span class="action-btn like">❤️ 点赞 25</span>
+      <span class="action-btn comment">💬 评论 8</span>
+    </div>
+    <div class="post-time">1小时前</div>
+  </div>
+
+</div>
+
+<!-- 浮动发布按钮 -->
+<div class="floating-btn" title="发布动态" onclick="goToPublish()">➕</div>
+
+<script>
+  function goBack() {
+    window.history.back();
+  }
+
+  function goToMyMoments() {
+    const tab = document.querySelectorAll('.tab-item')[1];
+    switchTab(tab);
+  }
+
+  function switchTab(el) {
+    document.querySelectorAll('.tab-item').forEach(t => t.classList.remove('active'));
+    if (el && typeof el.classList !== 'undefined') {
+      el.classList.add('active');
+    } else if (el && typeof el === 'string') {
+      // 例如通过函数调用切换到「我发布的」
+      document.querySelectorAll('.moment-card').forEach(card => {
+        card.style.display = el === 'mine' ? 
+          (card.querySelector('.username').innerText.includes('张三') ? 'block' : 'none') :
+          'block';
+      });
+    } else {
+      document.querySelectorAll('.moment-card').forEach(card => {
+        card.style.display = 'block';
+      });
+    }
+  }
+
+  function goToPublish() {
+    alert('跳转至发布动态页面...');
+    // 实际开发中可替换为跳转
+    // window.location.href = 'publish-moment.html';
+  }
+</script>
+
+</body>
+</html>
