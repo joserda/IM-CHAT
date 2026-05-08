@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IM 聊天 App - 注册</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .register-container {
+      width: 100%;
+      max-width: 400px;
+      background: white;
+      border-radius: 16px;
+      padding: 30px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .register-container h2 {
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .form-group {
+      margin-bottom: 24px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 15px;
+      font-weight: 500;
+      margin-bottom: 8px;
+      color: #555;
+    }
+
+    /* 单独定义输入框样式 */
+    .form-input {
+      width: 100%;
+      padding: 12px 14px;
+      font-size: 16px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+
+    .form-input:focus {
+      border-color: #007AFF;
+      box-shadow: 0 0 0 2px rgba(0, 122, 255, 0.2);
+    }
+
+    /* 输入框 + 按钮组合 */
+    .input-with-button {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .input-with-button .form-input {
+      flex: 1;
+    }
+
+    .form-btn {
+      padding: 12px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      background-color: #007AFF;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .form-btn:hover {
+      background-color: #005ecc;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: 600;
+      background-color: #007AFF;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      margin-top: 10px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #005ecc;
+    }
+
+    .link-login {
+      display: block;
+      text-align: center;
+      margin-top: 24px;
+      font-size: 14px;
+      color: #007AFF;
+      text-decoration: none;
+    }
+
+    .divider {
+      text-align: center;
+      margin: 24px 0;
+      color: #ccc;
+      position: relative;
+    }
+
+    .divider::before,
+    .divider::after {
+      content: '';
+      position: absolute;
+      top: 50%;
+      height: 1px;
+      width: 40%;
+      background: #ccc;
+    }
+
+    .divider::before {
+      left: 0;
+    }
+
+    .divider::after {
+      right: 0;
+    }
+
+    .divider span {
+      position: relative;
+      z-index: 1;
+      background: #f9f9f9;
+      padding: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="register-container">
+
+  <h2>注册新账号</h2>
+
+  <!-- 邮箱 -->
+  <div class="form-group">
+    <label>邮箱地址</label>
+    <input type="email" class="form-input" placeholder="yourname@example.com" />
+  </div>
+
+  <!-- 验证码 -->
+  <div class="form-group">
+    <label>验证码</label>
+    <div class="input-with-button">
+      <input type="text" class="form-input" placeholder="请输入验证码" />
+      <button type="button" class="form-btn">发送验证码</button>
+    </div>
+  </div>
+
+  <!-- 密码 -->
+  <div class="form-group">
+    <label>设置密码</label>
+    <input type="password" class="form-input" placeholder="请输入密码" />
+  </div>
+
+  <!-- 提交注册 -->
+  <button class="submit-btn">立即注册</button>
+
+  <!-- 分隔线 -->
+  <div class="divider"><span>已有账号？</span></div>
+  <a href="login.html" class="link-login">去登录 →</a>
+
+</div>
+
+</body>
+</html>

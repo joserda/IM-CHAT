@@ -1,0 +1,1151 @@
+2025-05-05 13:29:51.003 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 13:29:51.053 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 18820 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 13:29:51.053 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 13:29:54.501 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 13:29:54.507 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 13:29:54.567 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 34 ms. Found 0 Redis repository interfaces.
+2025-05-05 13:29:55.599 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 13:29:55.619 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 13:29:55.621 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 13:29:55.621 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 13:29:55.680 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 13:29:55.681 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4581 ms
+2025-05-05 13:29:55.761 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'globalExceptionHandler': Lookup method resolution failed
+2025-05-05 13:29:55.763 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2025-05-05 13:29:55.781 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-05 13:29:55.798 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'globalExceptionHandler': Lookup method resolution failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:498)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.determineCandidateConstructors(AutowiredAnnotationBeanPostProcessor.java:368)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineConstructorsFromBeanPostProcessors(AbstractAutowireCapableBeanFactory.java:1326)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1221)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1221)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1187)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1122)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351)
+	at com.example.imbackend.ImBackendApplication.main(ImBackendApplication.java:15)
+Caused by: java.lang.IllegalStateException: Failed to introspect Class [com.example.imbackend.common.GlobalExceptionHandler] from ClassLoader [jdk.internal.loader.ClassLoaders$AppClassLoader@36baf30c]
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:483)
+	at org.springframework.util.ReflectionUtils.doWithLocalMethods(ReflectionUtils.java:320)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.checkLookupMethods(AutowiredAnnotationBeanPostProcessor.java:476)
+	... 21 common frames omitted
+Caused by: java.lang.NoClassDefFoundError: com/example/imbackend/common/GlobalExceptionHandler$ErrorResponse
+	at java.base/java.lang.Class.getDeclaredMethods0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredMethods(Class.java:3578)
+	at java.base/java.lang.Class.getDeclaredMethods(Class.java:2676)
+	at org.springframework.util.ReflectionUtils.getDeclaredMethods(ReflectionUtils.java:465)
+	... 23 common frames omitted
+Caused by: java.lang.ClassNotFoundException: com.example.imbackend.common.GlobalExceptionHandler$ErrorResponse
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 27 common frames omitted
+2025-05-05 13:34:55.961 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 13:34:56.013 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 18500 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 13:34:56.015 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 13:34:57.217 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 13:34:57.221 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 13:34:57.260 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 0 Redis repository interfaces.
+2025-05-05 13:34:57.970 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 13:34:57.985 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 13:34:57.986 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 13:34:57.986 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 13:34:58.037 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 13:34:58.038 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1972 ms
+2025-05-05 13:34:59.357 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 13:34:59.828 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 13:34:59.836 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 13:34:59.845 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 4.521 seconds (process running for 5.303)
+2025-05-05 13:38:29.270 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 13:38:29.284 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 13:38:29.298 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 13:38:32.163 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 13:38:32.226 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 22140 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 13:38:32.227 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 13:38:32.977 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 13:38:32.981 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 13:38:33.022 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 23 ms. Found 0 Redis repository interfaces.
+2025-05-05 13:38:33.668 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 13:38:33.683 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 13:38:33.684 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 13:38:33.685 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 13:38:33.740 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 13:38:33.740 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1458 ms
+2025-05-05 13:38:34.787 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 13:38:35.242 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 13:38:35.251 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 13:38:35.258 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 3.72 seconds (process running for 4.503)
+2025-05-05 13:40:06.469 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 13:40:06.469 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 13:40:06.470 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-05 13:40:06.647 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-05 13:40:06.793 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52731cd9
+2025-05-05 13:40:06.794 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-05 13:40:06.932 [http-nio-8080-exec-1] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 13:43:48.489 [http-nio-8080-exec-2] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 13:48:19.125 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 13:48:19.139 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 13:48:19.161 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 13:48:19.166 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-05 13:48:19.174 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-05 13:48:24.746 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 13:48:24.787 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 13536 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 13:48:24.789 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 13:48:25.614 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 13:48:25.617 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 13:48:25.657 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 0 Redis repository interfaces.
+2025-05-05 13:48:26.539 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 13:48:26.585 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 13:48:26.590 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 13:48:26.590 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 13:48:26.749 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 13:48:26.750 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1919 ms
+2025-05-05 13:48:28.331 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 13:48:29.163 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 13:48:29.175 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 13:48:29.183 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 5.027 seconds (process running for 6.057)
+2025-05-05 13:49:04.137 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 13:49:04.138 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 13:49:04.139 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-05 13:49:04.176 [http-nio-8080-exec-1] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：9b52aa09-6682-4c34-9d9d-2e6f06381084
+2025-05-05 13:49:04.389 [http-nio-8080-exec-2] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：9b52aa09-6682-4c34-9d9d-2e6f06381084
+2025-05-05 13:49:17.367 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-05 13:49:17.506 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3ee1f2d4
+2025-05-05 13:49:17.507 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-05 13:49:17.627 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 13:49:23.057 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 13:49:28.310 [http-nio-8080-exec-1] INFO  c.e.i.netty.NettyWebSocketServer - 用户1918320064541786114不在线，消息将在用户上线后推送
+2025-05-05 13:49:33.045 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 13:49:33.156 [http-nio-8080-exec-6] INFO  c.e.i.netty.NettyWebSocketServer - 用户1918320064541786114不在线，消息将在用户上线后推送
+2025-05-05 13:49:35.994 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 13:54:27.686 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 13:54:29.654 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 13:54:39.702 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 13:54:54.708 [http-nio-8080-exec-7] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 14:02:43.167 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:02:43.167 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:02:43.182 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:03:29.277 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:03:29.277 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:03:29.284 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:05:50.255 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:05:50.256 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:05:50.275 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:06:06.939 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:06:06.939 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:06:06.950 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:06:26.204 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:06:26.204 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:06:26.223 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:06:38.294 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:06:38.294 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:06:38.307 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:07:35.354 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:07:35.354 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:07:35.362 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:07:47.890 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:07:47.890 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:07:47.897 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:08:10.285 [http-nio-8080-exec-1] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:08:10.285 [http-nio-8080-exec-1] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:08:10.293 [http-nio-8080-exec-1] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:08:25.940 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:08:25.940 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:08:25.947 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:09:59.535 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:09:59.536 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:09:59.543 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:10:08.052 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:10:08.052 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:10:08.057 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:10:17.078 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:10:17.078 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:10:17.088 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:10:47.496 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:10:47.497 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:10:47.504 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:11:56.263 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:11:56.263 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:11:56.271 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:12:37.937 [http-nio-8080-exec-8] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 14:12:47.732 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:12:47.732 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:12:47.738 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:16:24.320 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:16:33.622 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:16:37.547 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:16:40.626 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:16:43.646 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:16:49.451 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 14:16:50.890 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:17:00.906 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:17:10.375 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 14:17:22.170 [http-nio-8080-exec-10] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-05 14:17:33.428 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:19:31.377 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:22:49.969 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:22:59.788 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 14:23:04.698 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 14:23:14.717 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 14:23:24.722 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 14:23:55.479 [http-nio-8080-exec-8] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 14:24:00.927 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:24:04.812 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:24:13.625 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:25:14.012 [http-nio-8080-exec-10] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 14:25:20.305 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:26:47.303 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:26:57.352 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:27:07.342 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:27:17.351 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:27:27.342 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:27:37.366 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:27:47.371 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:27:57.374 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:28:00.989 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:28:10.486 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:28:20.054 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:28:30.077 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:28:40.106 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:28:41.865 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:28:51.889 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:29:01.888 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:29:11.898 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:29:21.889 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:29:30.334 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:29:40.355 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:29:43.987 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:29:53.026 [http-nio-8080-exec-7] INFO  c.e.i.netty.NettyWebSocketServer - 已推送群聊消息到群组：1918906192022044673
+2025-05-05 14:29:53.987 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:30:04.016 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:30:06.292 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:30:16.319 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:30:20.481 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:30:29.613 [http-nio-8080-exec-7] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 14:30:34.060 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:30:44.099 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:30:54.108 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:31:03.669 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:31:14.296 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 14:31:21.772 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:31:24.036 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 14:31:29.278 [http-nio-8080-exec-6] INFO  c.e.i.netty.NettyWebSocketServer - 已推送群聊消息到群组：1918919216346796033
+2025-05-05 14:31:39.324 [http-nio-8080-exec-5] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-05 14:31:45.166 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:31:45.232 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:31:48.429 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:31:48.480 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:31:58.501 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:08.515 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:18.517 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:28.518 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:31.231 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:35.167 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:45.185 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:48.336 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:32:58.364 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:33:08.359 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:33:18.367 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:33:28.366 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:33:38.369 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:33:48.382 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:33:58.390 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:34:08.391 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:34:18.404 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:34:28.403 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:34:38.412 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:34:48.416 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:34:58.424 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:35:08.439 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:35:18.438 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:35:28.444 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:35:38.459 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:35:48.463 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:35:53.512 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:36:03.541 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:36:08.599 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:36:18.630 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:36:28.640 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:36:35.955 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:38:03.440 [http-nio-8080-exec-9] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 14:38:09.179 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:38:12.170 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:38:14.844 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:38:17.501 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 14:38:19.132 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:38:21.897 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:38:31.935 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 14:38:37.632 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 14:38:37.632 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:38:37.637 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 14:38:53.546 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 14:38:53.546 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:38:53.550 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 14:39:02.565 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:39:02.565 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:39:02.572 [http-nio-8080-exec-4] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:39:21.819 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 14:39:21.819 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:39:21.830 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 14:40:00.360 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 14:40:00.360 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:40:00.364 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 14:41:13.170 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 14:41:13.170 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:41:13.176 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 14:42:15.245 [http-nio-8080-exec-1] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 14:42:15.245 [http-nio-8080-exec-1] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 14:42:15.249 [http-nio-8080-exec-1] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 14:42:25.024 [http-nio-8080-exec-4] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-05 14:42:31.065 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 14:42:31.065 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-05 14:42:31.070 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 14:42:33.668 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:42:33.668 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-05 14:42:33.674 [http-nio-8080-exec-3] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:42:37.112 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 14:42:37.112 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-05 14:42:37.116 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 14:43:23.769 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 14:43:25.007 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:43:30.991 [http-nio-8080-exec-8] INFO  c.e.i.netty.NettyWebSocketServer - 已推送群聊消息到群组：1918906192022044673
+2025-05-05 14:43:35.027 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:43:45.031 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:43:55.034 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:44:05.042 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:44:15.047 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:44:25.050 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:44:35.053 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:44:45.058 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:44:55.060 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 14:45:31.655 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:45:32.261 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 14:47:21.184 [http-nio-8080-exec-10] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 14:47:26.043 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 3 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 14:47:29.912 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 14:58:14.006 [http-nio-8080-exec-6] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-05 15:00:58.298 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:03:30.061 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:03:40.091 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:03:50.092 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:04:00.097 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:04:10.106 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:04:20.113 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:04:26.957 [http-nio-8080-exec-3] INFO  c.e.i.controller.MessageController - 开始处理群聊文件上传，发送者：1918320064541786114，群组：1918906192022044673, 文件名：1746428666189_IMG_20250418_200357.jpg，文件大小：29060，文件类型：image/jpeg
+2025-05-05 15:04:26.957 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.OssServiceImpl - 上传群聊文件，发送者：1918320064541786114，群组：1918906192022044673, 原始文件名：1746428666189_IMG_20250418_200357.jpg
+2025-05-05 15:04:26.961 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.OssServiceImpl - 群聊文件OSS路径: group-chat-files/20250505/191_191_c79597fa_1746428666.jpg
+2025-05-05 15:04:26.975 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.OssServiceImpl - 准备上传文件到OSS: group-chat-files/20250505/191_191_c79597fa_1746428666.jpg
+2025-05-05 15:04:27.283 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.OssServiceImpl - 上传文件成功: group-chat-files/20250505/191_191_c79597fa_1746428666.jpg
+2025-05-05 15:04:27.283 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.OssServiceImpl - 生成文件访问URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/group-chat-files/20250505/191_191_c79597fa_1746428666.jpg [对象名: group-chat-files/20250505/191_191_c79597fa_1746428666.jpg]
+2025-05-05 15:04:27.283 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.OssServiceImpl - 生成文件访问URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/group-chat-files/20250505/191_191_c79597fa_1746428666.jpg [对象名: group-chat-files/20250505/191_191_c79597fa_1746428666.jpg]
+2025-05-05 15:04:27.283 [http-nio-8080-exec-3] INFO  c.e.i.controller.MessageController - 群聊文件上传成功, URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/group-chat-files/20250505/191_191_c79597fa_1746428666.jpg
+2025-05-05 15:04:27.283 [http-nio-8080-exec-3] INFO  c.e.i.controller.MessageController - 文件内容类型: image
+2025-05-05 15:04:27.284 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageServiceImpl - 发送群聊文件消息: 发送者ID=1918320064541786114, 群组ID=1918906192022044673, 文件名=1746428666189_IMG_20250418_200357.jpg, 内容类型=image, 文件URL=https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/group-chat-files/20250505/191_191_c79597fa_1746428666.jpg
+2025-05-05 15:04:27.287 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageServiceImpl - 群聊文件消息保存成功，消息ID: 1919287055364669442, 文件URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/group-chat-files/20250505/191_191_c79597fa_1746428666.jpg
+2025-05-05 15:04:27.291 [http-nio-8080-exec-3] INFO  c.e.i.netty.NettyWebSocketServer - 已推送群聊消息到群组：1918906192022044673
+2025-05-05 15:04:27.293 [http-nio-8080-exec-3] INFO  c.e.i.controller.MessageController - 发送群聊文件消息成功, 消息ID: 1919287055364669442, 文件URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/group-chat-files/20250505/191_191_c79597fa_1746428666.jpg
+2025-05-05 15:04:30.110 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:04:35.242 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:04:37.023 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:05:01.240 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 15:05:01.240 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-05 15:05:01.248 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 15:05:05.230 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 15:05:05.230 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-05 15:05:05.234 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 15:06:09.253 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:06:19.278 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:06:29.282 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:06:35.567 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:06:45.574 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:06:55.583 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:07:05.593 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:07:15.594 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:07:25.617 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:07:35.616 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:07:45.626 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:07:55.623 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:08:05.630 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:08:15.638 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:08:25.647 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:08:31.903 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:09:42.355 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:11:57.638 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 15:11:59.273 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 15:12:39.294 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 15:12:44.490 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:12:49.308 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 15:12:55.085 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 15:13:18.672 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:14:14.048 [http-nio-8080-exec-3] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：6acc9f35-e762-4a33-a35a-91458562b047
+2025-05-05 15:14:14.063 [nioEventLoopGroup-5-1] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:58329
+2025-05-05 15:14:14.415 [http-nio-8080-exec-8] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：6acc9f35-e762-4a33-a35a-91458562b047
+2025-05-05 15:14:24.789 [http-nio-8080-exec-4] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 15:14:31.589 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:14:41.604 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:14:51.590 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:15:01.602 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:15:11.865 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:15:21.630 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:15:31.856 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:15:41.860 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:15:51.867 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:16:01.863 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:16:11.862 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:16:21.867 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:17:06.871 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:17:15.035 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:17:21.592 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:17:31.589 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:17:41.860 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:17:51.595 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:18:01.593 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:18:11.590 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:18:13.975 [nioEventLoopGroup-5-1] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:58329
+2025-05-05 15:18:16.999 [nioEventLoopGroup-5-2] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:59233
+2025-05-05 15:18:21.600 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:18:31.588 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:18:41.595 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:18:51.601 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:19:01.591 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:19:11.589 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:19:21.603 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:19:31.600 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:19:41.601 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:19:51.865 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:20:01.869 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:20:11.870 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:20:21.869 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:20:31.869 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:20:41.863 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:21:06.872 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:22:06.880 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:22:17.000 [nioEventLoopGroup-5-2] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:59233
+2025-05-05 15:22:20.864 [nioEventLoopGroup-5-3] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:59522
+2025-05-05 15:22:23.654 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:22:33.864 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:22:43.875 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:22:53.859 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:23:03.860 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:23:13.864 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:23:23.868 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:24:06.864 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:25:06.870 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:25:09.930 [nioEventLoopGroup-5-3] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:59522
+2025-05-05 15:25:10.953 [nioEventLoopGroup-5-4] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:59778
+2025-05-05 15:25:11.424 [nioEventLoopGroup-5-5] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/127.0.0.1:59787
+2025-05-05 15:25:11.669 [nioEventLoopGroup-5-5] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/127.0.0.1:59787
+2025-05-05 15:25:19.781 [http-nio-8080-exec-8] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 15:25:24.056 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:25:34.060 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:25:44.065 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:25:54.061 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:26:04.066 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:26:14.065 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:26:24.076 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:26:34.080 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:26:41.490 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:26:51.499 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:27:01.508 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:27:11.498 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:27:21.497 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:27:31.495 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:27:41.504 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:27:51.501 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:28:01.493 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:28:11.500 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:28:21.500 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:28:31.495 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:28:41.495 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:28:51.504 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:29:01.499 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:29:10.963 [nioEventLoopGroup-5-4] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:59778
+2025-05-05 15:29:11.500 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:29:13.973 [nioEventLoopGroup-5-6] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:60049
+2025-05-05 15:29:21.501 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:29:31.501 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:29:41.506 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:29:51.509 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:30:01.499 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:30:11.504 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:30:21.496 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:30:31.502 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:30:41.495 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:30:51.493 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:31:01.502 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:31:11.501 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:31:21.507 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:31:31.510 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:31:41.502 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:31:51.502 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:32:01.507 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:32:11.503 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:32:21.506 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:32:31.509 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:32:41.504 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:32:51.499 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:33:01.502 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:33:11.503 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:33:13.971 [nioEventLoopGroup-5-6] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:60049
+2025-05-05 15:33:16.985 [nioEventLoopGroup-5-7] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:60285
+2025-05-05 15:33:21.510 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:33:31.493 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:33:41.493 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:33:51.494 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:34:01.508 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:34:11.502 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:34:21.496 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:34:31.494 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:34:41.508 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:34:51.509 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:35:01.506 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:35:11.500 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:35:21.502 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:35:31.501 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:35:41.507 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:35:51.507 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:36:01.499 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:36:11.496 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:36:21.512 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:36:31.510 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:36:41.497 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:36:51.498 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:37:01.505 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:37:11.500 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:37:16.999 [nioEventLoopGroup-5-7] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:60285
+2025-05-05 15:37:20.016 [nioEventLoopGroup-5-8] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:60562
+2025-05-05 15:37:21.499 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:37:31.493 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:37:41.509 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:37:51.495 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:38:01.502 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:38:11.505 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:38:21.508 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:38:31.495 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:38:41.501 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:38:51.494 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:39:01.502 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:39:11.509 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:39:21.503 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:39:31.504 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:39:41.501 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:39:51.502 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:40:01.499 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:40:11.492 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:40:21.501 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:40:31.492 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:40:41.492 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:40:51.494 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:41:01.504 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:41:11.495 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:41:20.024 [nioEventLoopGroup-5-8] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:60562
+2025-05-05 15:41:21.501 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:41:23.037 [nioEventLoopGroup-5-9] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:60811
+2025-05-05 15:41:31.497 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 15:42:04.481 [nioEventLoopGroup-5-9] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:60811
+2025-05-05 15:44:10.069 [http-nio-8080-exec-7] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 15:58:50.325 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 15:58:50.325 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 15:58:50.337 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 16:01:50.869 [http-nio-8080-exec-6] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-05 16:03:30.049 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:03:33.244 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:03:47.475 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:03:57.507 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:04:07.541 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:04:17.532 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:04:27.545 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:04:37.547 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:04:47.543 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:04:57.564 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:05:07.570 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:05:17.578 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:05:27.571 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:05:37.587 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:05:47.590 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:05:57.607 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:06:06.942 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:08:00.556 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-05 16:08:03.009 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:08:27.987 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 16:08:36.364 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 16:08:40.009 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 1 group messages as read for user 1917901869053915137 in group 1918919216346796033
+2025-05-05 16:08:43.037 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 16:08:46.832 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 4 group messages as read for user 1917901869053915137 in group 1918906192022044673
+2025-05-05 16:10:25.629 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 7 private messages as read for user 1917901869053915137 from 1918320064541786114
+2025-05-05 16:11:06.429 [http-nio-8080-exec-9] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-05 16:11:15.078 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:11:25.090 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:11:35.102 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:12:23.272 [http-nio-8080-exec-2] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:12:33.299 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:12:43.306 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:12:53.306 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:13:03.319 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:13:13.325 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:13:23.334 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:13:33.361 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:13:43.354 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:13:53.354 [http-nio-8080-exec-5] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-05 16:13:54.846 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 16:13:58.060 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:14:04.842 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-05 16:14:08.530 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 16:14:18.578 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 16:14:28.591 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 16:14:38.596 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 16:14:47.221 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-05 16:19:16.755 [http-nio-8080-exec-6] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 16:19:38.843 [http-nio-8080-exec-4] WARN  c.e.i.common.GlobalExceptionHandler - 业务异常: 验证码错误或已过期
+2025-05-05 16:21:55.625 [http-nio-8080-exec-1] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 16:34:54.778 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 16:34:54.795 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 16:34:54.817 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 16:34:54.825 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-05 16:34:54.827 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-05 16:39:01.101 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 16:39:01.139 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 25836 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 16:39:01.139 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 16:39:02.174 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 16:39:02.176 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 16:39:02.203 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2025-05-05 16:39:02.694 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 16:39:02.705 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:39:02.706 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 16:39:02.707 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 16:39:02.752 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 16:39:02.752 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1578 ms
+2025-05-05 16:39:03.304 [main] WARN  o.s.b.w.s.c.AnnotationConfigServletWebServerApplicationContext - Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'avatarController': Resolution of declared constructors on bean Class [com.example.imbackend.controller.AvatarController] from ClassLoader [jdk.internal.loader.ClassLoaders$AppClassLoader@36baf30c] failed
+2025-05-05 16:39:03.314 [main] INFO  o.a.catalina.core.StandardService - Stopping service [Tomcat]
+2025-05-05 16:39:03.323 [main] INFO  o.s.b.a.l.ConditionEvaluationReportLogger - 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2025-05-05 16:39:03.334 [main] ERROR o.s.boot.SpringApplication - Application run failed
+org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'avatarController': Resolution of declared constructors on bean Class [com.example.imbackend.controller.AvatarController] from ClassLoader [jdk.internal.loader.ClassLoaders$AppClassLoader@36baf30c] failed
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.determineCandidateConstructors(AutowiredAnnotationBeanPostProcessor.java:384)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.determineConstructorsFromBeanPostProcessors(AbstractAutowireCapableBeanFactory.java:1326)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1221)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:371)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1221)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1187)
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1122)
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:987)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:627)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:753)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1362)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1351)
+	at com.example.imbackend.ImBackendApplication.main(ImBackendApplication.java:15)
+Caused by: java.lang.NoClassDefFoundError: UserService
+	at java.base/java.lang.Class.getDeclaredConstructors0(Native Method)
+	at java.base/java.lang.Class.privateGetDeclaredConstructors(Class.java:3549)
+	at java.base/java.lang.Class.getDeclaredConstructors(Class.java:2727)
+	at org.springframework.beans.factory.annotation.AutowiredAnnotationBeanPostProcessor.determineCandidateConstructors(AutowiredAnnotationBeanPostProcessor.java:379)
+	... 20 common frames omitted
+Caused by: java.lang.ClassNotFoundException: UserService
+	at java.base/jdk.internal.loader.BuiltinClassLoader.loadClass(BuiltinClassLoader.java:641)
+	at java.base/jdk.internal.loader.ClassLoaders$AppClassLoader.loadClass(ClassLoaders.java:188)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	... 24 common frames omitted
+2025-05-05 16:42:54.891 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 16:42:54.934 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 13772 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 16:42:54.935 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 16:42:55.505 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 16:42:55.507 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 16:42:55.542 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2025-05-05 16:42:56.039 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 16:42:56.053 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:42:56.055 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 16:42:56.055 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 16:42:56.111 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 16:42:56.112 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1136 ms
+2025-05-05 16:42:57.209 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 16:42:57.637 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:42:57.646 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 16:42:57.654 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 3.183 seconds (process running for 3.733)
+2025-05-05 16:44:14.942 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 16:44:14.942 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 16:44:14.945 [http-nio-8080-exec-2] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-05 16:44:14.995 [http-nio-8080-exec-2] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：dceb25ed-c7b7-407e-80f6-2baeec028e8b
+2025-05-05 16:44:15.172 [http-nio-8080-exec-1] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：dceb25ed-c7b7-407e-80f6-2baeec028e8b
+2025-05-05 16:44:40.951 [http-nio-8080-exec-4] WARN  c.e.i.common.GlobalExceptionHandler - 业务异常: 验证码无效或已过期
+2025-05-05 16:50:18.828 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 16:50:18.841 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 16:50:18.854 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 16:50:23.081 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 16:50:23.117 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 13628 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 16:50:23.117 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 16:50:23.666 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 16:50:23.669 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 16:50:23.702 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 0 Redis repository interfaces.
+2025-05-05 16:50:24.185 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 16:50:24.196 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:50:24.197 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 16:50:24.197 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 16:50:24.241 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 16:50:24.241 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1090 ms
+2025-05-05 16:50:25.157 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 16:50:25.546 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:50:25.554 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 16:50:25.561 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 2.944 seconds (process running for 3.663)
+2025-05-05 16:50:49.299 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 16:50:49.299 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 16:50:49.301 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2025-05-05 16:51:00.965 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-05 16:51:01.102 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5203cef8
+2025-05-05 16:51:01.104 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-05 16:51:01.153 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.UserServiceImpl - 用户通过邮箱验证码登录成功: 2312892148@qq.com
+2025-05-05 16:51:18.276 [http-nio-8080-exec-4] ERROR c.e.i.common.GlobalExceptionHandler - 服务器内部错误
+java.lang.RuntimeException: 请求过于频繁，请稍后再试
+	at com.example.imbackend.service.impl.EmailServiceImpl.sendVerificationCode(EmailServiceImpl.java:36)
+	at com.example.imbackend.controller.AuthController.requestEmailCode(AuthController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at cn.dev33.satoken.filter.SaPathCheckFilterForJakartaServlet.doFilter(SaPathCheckFilterForJakartaServlet.java:55)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.imbackend.config.RequestResponseLoggingFilter.doFilter(RequestResponseLoggingFilter.java:32)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-05-05 16:51:27.576 [http-nio-8080-exec-7] ERROR c.e.i.common.GlobalExceptionHandler - 服务器内部错误
+java.lang.RuntimeException: 请求过于频繁，请稍后再试
+	at com.example.imbackend.service.impl.EmailServiceImpl.sendVerificationCode(EmailServiceImpl.java:36)
+	at com.example.imbackend.controller.AuthController.requestEmailCode(AuthController.java:60)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:986)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:891)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at cn.dev33.satoken.filter.SaPathCheckFilterForJakartaServlet.doFilter(SaPathCheckFilterForJakartaServlet.java:55)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.imbackend.config.RequestResponseLoggingFilter.doFilter(RequestResponseLoggingFilter.java:32)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-05-05 16:52:04.440 [http-nio-8080-exec-9] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: 未能读取到有效 token
+2025-05-05 16:53:06.637 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 16:53:06.652 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 16:53:06.670 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 16:53:06.677 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-05 16:53:06.684 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-05 16:53:10.669 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 16:53:10.707 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 11128 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 16:53:10.708 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 16:53:11.288 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 16:53:11.290 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 16:53:11.319 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2025-05-05 16:53:11.824 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 16:53:11.835 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:53:11.836 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 16:53:11.836 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 16:53:11.884 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 16:53:11.884 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1137 ms
+2025-05-05 16:53:12.901 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 16:53:13.396 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:53:13.405 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 16:53:13.412 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 3.188 seconds (process running for 3.772)
+2025-05-05 16:53:21.109 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 16:53:21.110 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 16:53:21.110 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-05-05 16:53:31.030 [http-nio-8080-exec-2] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: 未能读取到有效 token
+2025-05-05 16:54:28.262 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 16:54:28.276 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 16:54:28.293 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 16:54:31.961 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 16:54:31.997 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 19024 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 16:54:31.997 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 16:54:32.621 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 16:54:32.623 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 16:54:32.651 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 16 ms. Found 0 Redis repository interfaces.
+2025-05-05 16:54:33.119 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 16:54:33.130 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:54:33.131 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 16:54:33.131 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 16:54:33.175 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 16:54:33.175 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1144 ms
+2025-05-05 16:54:34.254 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 16:54:34.705 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 16:54:34.714 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 16:54:34.721 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 3.189 seconds (process running for 3.759)
+2025-05-05 16:54:51.764 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 16:54:51.765 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 16:54:51.766 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-05-05 16:55:21.567 [http-nio-8080-exec-5] WARN  c.e.i.common.GlobalExceptionHandler - 业务异常: 验证码无效或已过期
+2025-05-05 17:00:21.935 [http-nio-8080-exec-6] WARN  c.e.i.common.GlobalExceptionHandler - 业务异常: 验证码无效或已过期
+2025-05-05 17:00:27.819 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 17:00:27.832 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 17:00:27.846 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 17:00:33.643 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 17:00:33.688 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 2296 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 17:00:33.688 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 17:00:34.419 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 17:00:34.421 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 17:00:34.452 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2025-05-05 17:00:35.011 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 17:00:35.024 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 17:00:35.027 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 17:00:35.027 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 17:00:35.075 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 17:00:35.075 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1349 ms
+2025-05-05 17:00:36.043 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 17:00:36.441 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 17:00:36.449 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 17:00:36.458 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 3.534 seconds (process running for 4.195)
+2025-05-05 17:01:01.343 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 17:01:01.343 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 17:01:01.344 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-05 17:06:41.352 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 17:06:41.365 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 17:06:41.379 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 17:06:46.639 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 17:06:46.687 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 9680 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 17:06:46.687 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 17:06:47.492 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 17:06:47.495 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 17:06:47.532 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 21 ms. Found 0 Redis repository interfaces.
+2025-05-05 17:06:48.212 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 17:06:48.232 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 17:06:48.234 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 17:06:48.234 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 17:06:48.299 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 17:06:48.299 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1559 ms
+2025-05-05 17:06:49.716 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 17:06:50.110 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 17:06:50.119 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 17:06:50.125 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 4.012 seconds (process running for 4.592)
+2025-05-05 17:07:01.280 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 17:07:01.280 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 17:07:01.281 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-05 17:07:03.151 [http-nio-8080-exec-1] INFO  c.e.i.service.impl.EmailServiceImpl - 已发送验证码到邮箱: 2312892148@qq.com
+2025-05-05 17:07:09.570 [http-nio-8080-exec-2] INFO  c.e.i.service.impl.EmailServiceImpl - 验证码验证(不删除): 2312892148@qq.com, 结果: true
+2025-05-05 17:07:09.571 [http-nio-8080-exec-2] INFO  c.e.i.controller.AuthController - 验证码验证成功(不删除): 2312892148@qq.com
+2025-05-05 17:07:36.644 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.EmailServiceImpl - 验证码验证成功并已删除: 2312892148@qq.com
+2025-05-05 17:07:36.726 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-05 17:07:36.869 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2788a6b
+2025-05-05 17:07:36.870 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-05 17:07:36.997 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.UserServiceImpl - 用户通过邮箱验证码重置密码成功: 2312892148@qq.com
+2025-05-05 17:07:46.878 [http-nio-8080-exec-4] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 17:08:09.386 [http-nio-8080-exec-7] INFO  c.e.i.service.impl.UserServiceImpl - 用户修改密码成功: 1917901869053915137
+2025-05-05 17:08:35.582 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-05 17:08:35.582 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 17:08:35.600 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-05 17:09:08.323 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 用户1917901869053915137上传动态图片，数量：1
+2025-05-05 17:09:08.336 [http-nio-8080-exec-2] INFO  c.e.i.service.impl.OssServiceImpl - 准备上传文件到OSS: attachments/20250505/43f67c33_1746436139.jpg
+2025-05-05 17:09:08.344 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 用户1917901869053915137上传动态图片，数量：1
+2025-05-05 17:09:08.353 [http-nio-8080-exec-8] INFO  c.e.i.service.impl.OssServiceImpl - 准备上传文件到OSS: attachments/20250505/b867995d_1746436139.jpg
+2025-05-05 17:09:08.394 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 用户1917901869053915137上传动态图片，数量：1
+2025-05-05 17:09:08.405 [http-nio-8080-exec-9] INFO  c.e.i.service.impl.OssServiceImpl - 准备上传文件到OSS: attachments/20250505/d5fea6fe_1746436139.png
+2025-05-05 17:09:08.946 [http-nio-8080-exec-8] INFO  c.e.i.service.impl.OssServiceImpl - 上传文件成功: attachments/20250505/b867995d_1746436139.jpg
+2025-05-05 17:09:08.946 [http-nio-8080-exec-2] INFO  c.e.i.service.impl.OssServiceImpl - 上传文件成功: attachments/20250505/43f67c33_1746436139.jpg
+2025-05-05 17:09:08.946 [http-nio-8080-exec-2] INFO  c.e.i.service.impl.OssServiceImpl - 生成文件访问URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/attachments/20250505/43f67c33_1746436139.jpg [对象名: attachments/20250505/43f67c33_1746436139.jpg]
+2025-05-05 17:09:08.946 [http-nio-8080-exec-8] INFO  c.e.i.service.impl.OssServiceImpl - 生成文件访问URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/attachments/20250505/b867995d_1746436139.jpg [对象名: attachments/20250505/b867995d_1746436139.jpg]
+2025-05-05 17:09:08.946 [http-nio-8080-exec-8] INFO  c.e.i.controller.MomentController - 用户1917901869053915137上传动态图片成功，URLs：[https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/attachments/20250505/b867995d_1746436139.jpg]
+2025-05-05 17:09:08.946 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 用户1917901869053915137上传动态图片成功，URLs：[https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/attachments/20250505/43f67c33_1746436139.jpg]
+2025-05-05 17:09:08.968 [http-nio-8080-exec-9] INFO  c.e.i.service.impl.OssServiceImpl - 上传文件成功: attachments/20250505/d5fea6fe_1746436139.png
+2025-05-05 17:09:08.968 [http-nio-8080-exec-9] INFO  c.e.i.service.impl.OssServiceImpl - 生成文件访问URL: https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/attachments/20250505/d5fea6fe_1746436139.png [对象名: attachments/20250505/d5fea6fe_1746436139.png]
+2025-05-05 17:09:08.968 [http-nio-8080-exec-9] INFO  c.e.i.controller.MomentController - 用户1917901869053915137上传动态图片成功，URLs：[https://ibbook-bucket.oss-cn-beijing.aliyuncs.com/attachments/20250505/d5fea6fe_1746436139.png]
+2025-05-05 17:09:30.916 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1919318436027330562
+2025-05-05 17:09:30.916 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 17:09:30.923 [http-nio-8080-exec-6] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1919318436027330562
+2025-05-05 17:09:32.491 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1919318436027330562
+2025-05-05 17:09:32.491 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 17:09:32.500 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1919318436027330562
+2025-05-05 17:09:34.099 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1919318436027330562
+2025-05-05 17:09:34.099 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 17:09:34.110 [http-nio-8080-exec-10] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1919318436027330562
+2025-05-05 17:10:59.471 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 17:10:59.485 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 17:10:59.499 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 17:10:59.503 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-05 17:10:59.508 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-05 17:21:59.978 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 17:22:00.118 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 18036 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 17:22:00.120 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 17:22:00.858 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 17:22:00.861 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 17:22:00.901 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 18 ms. Found 0 Redis repository interfaces.
+2025-05-05 17:22:01.438 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 17:22:01.449 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 17:22:01.450 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 17:22:01.450 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 17:22:01.515 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 17:22:01.516 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1329 ms
+2025-05-05 17:22:02.820 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 17:22:03.244 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 17:22:03.253 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 17:22:03.260 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 4.143 seconds (process running for 4.88)
+2025-05-05 17:22:13.542 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 17:22:13.543 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 17:22:13.544 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-05 17:22:13.708 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-05 17:22:13.843 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4f5bbbd2
+2025-05-05 17:22:13.844 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-05 17:22:13.975 [http-nio-8080-exec-1] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yangkun
+2025-05-05 17:25:01.121 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918935991943692290
+2025-05-05 17:25:01.122 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 当前用户ID: 1917901869053915137
+2025-05-05 17:25:01.140 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918935991943692290
+2025-05-05 17:29:22.351 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 17:29:22.364 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 17:29:22.376 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-05 17:29:22.382 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-05 17:29:22.387 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-05 21:47:56.351 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-05 21:47:56.390 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 23860 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-05 21:47:56.391 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-05 21:47:57.947 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-05 21:47:57.951 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-05 21:47:57.994 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 22 ms. Found 0 Redis repository interfaces.
+2025-05-05 21:47:58.616 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-05 21:47:58.628 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-05 21:47:58.629 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-05 21:47:58.629 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-05 21:47:58.678 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-05 21:47:58.678 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2253 ms
+2025-05-05 21:47:59.797 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-05 21:48:00.238 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-05 21:48:00.245 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-05 21:48:00.252 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 4.414 seconds (process running for 5.937)
+2025-05-05 21:49:26.346 [http-nio-8080-exec-3] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-05 21:49:26.346 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-05 21:49:26.348 [http-nio-8080-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-05 21:49:26.389 [http-nio-8080-exec-3] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：Bearer 6eebd27d8f8a43979da43f3ebc3a0a9f
+2025-05-05 21:50:54.870 [http-nio-8080-exec-4] ERROR c.e.i.common.GlobalExceptionHandler - 服务器内部错误
+org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:267)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:441)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:382)
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:127)
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:68)
+	at org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:509)
+	at org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1284)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1065)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at cn.dev33.satoken.filter.SaPathCheckFilterForJakartaServlet.doFilter(SaPathCheckFilterForJakartaServlet.java:55)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.imbackend.config.RequestResponseLoggingFilter.doFilter(RequestResponseLoggingFilter.java:32)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-05-05 21:51:28.444 [http-nio-8080-exec-2] ERROR c.e.i.common.GlobalExceptionHandler - 服务器内部错误
+org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.handleNoMatch(RequestMappingInfoHandlerMapping.java:267)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.lookupHandlerMethod(AbstractHandlerMethodMapping.java:441)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodMapping.getHandlerInternal(AbstractHandlerMethodMapping.java:382)
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:127)
+	at org.springframework.web.servlet.mvc.method.RequestMappingInfoHandlerMapping.getHandlerInternal(RequestMappingInfoHandlerMapping.java:68)
+	at org.springframework.web.servlet.handler.AbstractHandlerMapping.getHandler(AbstractHandlerMapping.java:509)
+	at org.springframework.web.servlet.DispatcherServlet.getHandler(DispatcherServlet.java:1284)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1065)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CorsFilter.doFilterInternal(CorsFilter.java:91)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at cn.dev33.satoken.filter.SaPathCheckFilterForJakartaServlet.doFilter(SaPathCheckFilterForJakartaServlet.java:55)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at com.example.imbackend.config.RequestResponseLoggingFilter.doFilter(RequestResponseLoggingFilter.java:32)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1740)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1189)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:658)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-05-05 21:52:25.546 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-05 21:52:25.560 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-05 21:52:25.573 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭

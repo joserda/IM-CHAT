@@ -1,0 +1,217 @@
+{
+  "pages": [
+    {
+      "path": "pages/login/login",
+      "style": {
+        "navigationBarTitleText": "登录",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/register/register",
+      "style": {
+        "navigationBarTitleText": "注册",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/forgot-password/forgot-password",
+      "style": {
+        "navigationBarTitleText": "忘记密码",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/change-password/change-password",
+      "style": {
+        "navigationBarTitleText": "修改密码",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/me/me",
+      "style": {
+        "navigationBarTitleText": "我的",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "titleNView": false 
+        }
+      }
+    },
+    {
+      "path": "pages/me/edit-profile",
+      "style": {
+        "navigationBarTitleText": "编辑资料",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/message-list/message-list",
+      "style": {
+        "navigationBarTitleText": "消息",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "titleNView": false 
+        }
+      }
+    },
+    {
+      "path": "pages/contacts/contacts",
+      "style": {
+        "navigationBarTitleText": "联系人",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "titleNView": false 
+        }
+      }
+    },
+    {
+      "path": "pages/moments/moments",
+      "style": {
+        "navigationBarTitleText": "动态",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark",
+        "navigationBarBackgroundColor": "#ffffff",
+        "navigationStyle": "custom",
+        "app-plus": {
+          "titleNView": false 
+        }
+      }
+    },
+    {
+      "path": "pages/moments/publish",
+      "style": {
+        "navigationBarTitleText": "发布动态",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/moments/detail",
+      "style": {
+        "navigationBarTitleText": "动态详情",
+        "enablePullDownRefresh": true,
+        "backgroundTextStyle": "dark",
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/chatroom/chatroom",
+      "style": {
+        "navigationBarTitleText": "聊天",
+        "navigationStyle": "custom",
+        "enablePullDownRefresh": false
+      }
+    },
+    {
+      "path": "pages/add-contact/add-contact",
+      "style": {
+        "navigationBarTitleText": "添加好友",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/friend-setting/friend-setting",
+      "style": {
+        "navigationBarTitleText": "好友设置",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/group/create-group",
+      "style": {
+        "navigationBarTitleText": "创建群聊",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/group/edit-group",
+      "style": {
+        "navigationBarTitleText": "编辑群聊",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    },
+    {
+      "path": "pages/group/add-members",
+      "style": {
+        "navigationBarTitleText": "添加群成员",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    },
+	{
+	  "path": "pages/group/join-group",
+	  "style": {
+	    "navigationBarTitleText": "加入群聊",
+	    "enablePullDownRefresh": false,
+	    "navigationStyle": "custom"
+	  }
+	},
+    {
+      "path": "pages/group-setting/group-setting",
+      "style": {
+        "navigationBarTitleText": "群聊设置",
+        "enablePullDownRefresh": false,
+        "navigationStyle": "custom"
+      }
+    }
+  ],
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#a691ff",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "height": "50px",
+    "fontSize": "10px",
+    "iconWidth": "24px",
+    "spacing": "3px",
+    "custom": true,
+    "list": [
+      {
+        "pagePath": "pages/message-list/message-list",
+        "text": "消息",
+        "iconPath": "static/tabbar/message.svg",
+        "selectedIconPath": "static/tabbar/message-active.svg"
+      },
+      {
+        "pagePath": "pages/contacts/contacts",
+        "text": "联系人",
+        "iconPath": "static/tabbar/contacts.svg",
+        "selectedIconPath": "static/tabbar/contacts-active.svg"
+      },
+      {
+        "pagePath": "pages/moments/moments",
+        "text": "动态",
+        "iconPath": "static/tabbar/moments.svg",
+        "selectedIconPath": "static/tabbar/moments-active.svg"
+      },
+      {
+        "pagePath": "pages/me/me",
+        "text": "我的",
+        "iconPath": "static/tabbar/me.svg",
+        "selectedIconPath": "static/tabbar/me-active.svg"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "IM聊天",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f4f4fc"
+  },
+  "uniIdRouter": {}
+}

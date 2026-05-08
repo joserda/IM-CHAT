@@ -1,0 +1,108 @@
+/* Font Awesome 图标样式 */
+/* Font Face 定义 */
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/fa-solid-900.woff2') format('woff2'),
+       url('../fonts/fa-solid-900.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Free';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/fa-regular-400.woff2') format('woff2'),
+       url('../fonts/fa-regular-400.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'Font Awesome 5 Brands';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/fa-brands-400.woff2') format('woff2'),
+       url('../fonts/fa-brands-400.ttf') format('truetype');
+}
+
+.fa-icon {
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  font-style: normal;
+  display: inline-block;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Font Awesome 实体类 */
+.fas {
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+}
+
+.far {
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 400;
+}
+
+.fab {
+  font-family: 'Font Awesome 5 Brands';
+  font-weight: 400;
+}
+
+/* 品牌图标 */
+.fa-brand {
+  font-family: 'Font Awesome 5 Brands';
+  font-weight: 400;
+}
+
+/* 常规图标 */
+.fa-regular {
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 400;
+}
+
+/* 为兼容之前的iconfont类添加的样式 */
+.iconfont {
+  font-family: 'Font Awesome 5 Free';
+  font-weight: 900;
+  font-style: normal;
+  display: inline-block;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* 图标定义 */
+.fa-envelope:before { content: "\f0e0"; }
+.fa-address-book:before { content: "\f2b9"; }
+.fa-newspaper:before { content: "\f1ea"; }
+.fa-user:before { content: "\f007"; }
+.fa-home:before { content: "\f015"; }
+.fa-search:before { content: "\f002"; }
+.fa-comment:before { content: "\f075"; }
+.fa-bell:before { content: "\f0f3"; }
+.fa-cog:before { content: "\f013"; }
+.fa-plus:before { content: "\f067"; }
+.fa-plus-circle:before { content: "\f055"; }
+.fa-trash:before { content: "\f1f8"; }
+.fa-edit:before { content: "\f044"; }
+.fa-times:before { content: "\f00d"; }
+.fa-check:before { content: "\f00c"; }
+.fa-ellipsis-h:before { content: "\f141"; }
+.fa-thumbs-up:before { content: "\f164"; }
+.fa-comment-dots:before { content: "\f4ad"; }
+.fa-share:before { content: "\f064"; }
+.fa-paper-plane:before { content: "\f1d8"; }
+.fa-users:before { content: "\f0c0"; }
+.fa-user-friends:before { content: "\f500"; }
+.fa-globe:before { content: "\f0ac"; }
+.fa-user-plus:before { content: "\f234"; }
+.fa-sign-in-alt:before { content: "\f2f6"; }
+.fa-pen:before { content: "\f304"; }
+.fa-image:before { content: "\f03e"; }
+.fa-camera:before { content: "\f030"; }
+.fa-lock:before { content: "\f023"; }
+.fa-clock:before { content: "\f017"; }
+.fa-eye:before { content: "\f06e"; }
+.fa-spinner:before { content: "\f110"; }
+.fa-arrow-down:before { content: "\f063"; }
+.fa-sign-in:before { content: "\f090"; } 

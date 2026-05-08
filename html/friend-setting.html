@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 好友设置</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 顶部导航栏 */
+    .navbar {
+      background-color: white;
+      padding: 16px 20px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    /* 好友信息区域 */
+    .profile-header {
+      background-color: white;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .avatar {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+    }
+
+    .user-info {
+      flex: 1;
+    }
+
+    .username {
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .signature {
+      font-size: 14px;
+      color: #777;
+      margin-top: 6px;
+    }
+
+    /* 设置菜单 */
+    .settings-menu {
+      background: white;
+      padding: 20px;
+    }
+
+    .setting-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      border-bottom: 1px solid #eee;
+      cursor: pointer;
+    }
+
+    .setting-item:last-child {
+      border-bottom: none;
+    }
+
+    .setting-title {
+      font-size: 16px;
+      color: #333;
+    }
+
+    .setting-desc {
+      font-size: 14px;
+      color: #999;
+    }
+
+    .danger-btn {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      text-align: center;
+      font-size: 16px;
+      font-weight: bold;
+      color: white;
+      background-color: #df5656;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .danger-btn:hover {
+      background-color: #c94a4a;
+    }
+
+    .action-btn {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      text-align: center;
+      font-size: 16px;
+      background-color: #a691ff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    .action-btn:hover {
+      background-color: #8e76e5;
+    }
+
+    /* 底部操作按钮 */
+    .bottom-actions {
+      padding: 20px;
+      background-color: white;
+      margin-top: auto;
+      border-top: 1px solid #eee;
+    }
+
+    /* 辅助返回按钮 */
+    .back-btn {
+      display: inline-block;
+      padding: 10px 16px;
+      font-size: 14px;
+      color: #a691ff;
+      border: 1px solid #dcd2ff;
+      border-radius: 8px;
+      background: white;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .back-btn:hover {
+      background-color: #f0f0ff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">好友设置</div>
+
+<!-- 好友信息 -->
+<div class="profile-header">
+  <div class="avatar"></div>
+  <div class="user-info">
+    <div class="username">张三</div>
+    <div class="signature">热爱生活，喜欢写代码</div>
+  </div>
+</div>
+
+<!-- 设置项 -->
+<div class="settings-menu">
+
+  <div class="setting-item">
+    <div>
+      <div class="setting-title">发送消息</div>
+      <div class="setting-desc">点击进入与该好友的聊天窗口</div>
+    </div>
+  </div>
+
+  <div class="setting-item">
+    <div>
+      <div class="setting-title">查看动态</div>
+      <div class="setting-desc">查看对方的所有公开动态</div>
+    </div>
+  </div>
+
+  <div class="setting-item">
+    <div>
+      <div class="setting-title">修改备注</div>
+      <div class="setting-desc">当前备注名：默认</div>
+    </div>
+  </div>
+
+  <div class="setting-item">
+    <div>
+      <div class="setting-title">拉黑/举报</div>
+      <div class="setting-desc">将此人加入黑名单或举报</div>
+    </div>
+  </div>
+
+  <button class="danger-btn" onclick="confirmDelete()">删除好友</button>
+
+</div>
+
+<!-- 返回按钮 -->
+<div class="bottom-actions">
+  <button class="back-btn" onclick="goBack()">← 返回</button>
+</div>
+
+<script>
+  function confirmDelete() {
+    if (confirm('你确定要删除该好友吗？此操作不可恢复')) {
+      alert('已删除好友');
+    }
+  }
+
+  function goBack() {
+    window.history.back();
+  }
+</script>
+
+</body>
+</html>

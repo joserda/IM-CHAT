@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 我的</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: start;
+      padding: 20px;
+    }
+
+    .me-container {
+      width: 100%;
+      max-width: 420px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 顶部个人信息区域 */
+    .profile-header {
+      padding: 20px;
+      background: linear-gradient(to right, #9a85ff, #bfaaff);
+      color: white;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .avatar {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      border: 3px solid rgba(255,255,255,0.3);
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+
+    .avatar:hover {
+      transform: scale(1.05);
+    }
+
+    .user-info {
+      flex: 1;
+    }
+
+    .username {
+      font-size: 20px;
+      font-weight: bold;
+      color: #fff;
+    }
+
+    .signature {
+      font-size: 14px;
+      color: #eaeaff;
+      margin-top: 6px;
+      line-height: 1.4;
+    }
+
+    .online-status {
+      display: flex;
+      align-items: center;
+      font-size: 13px;
+      color: #dfe6eb;
+      margin-top: 6px;
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #4cd964;
+      margin-right: 6px;
+    }
+
+    .edit-profile-btn {
+      position: relative;
+      padding: 8px 16px;
+      font-size: 14px;
+      color: white;
+      background-color: rgba(255, 255, 255, 0.2);
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .edit-profile-btn:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+
+    .qrcode-icon {
+      font-size: 28px;
+      color: #fff;
+      cursor: pointer;
+    }
+
+    /* 设置区域 */
+    .section {
+      padding: 16px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .section h3 {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 12px;
+    }
+
+    .setting-item {
+      display: flex;
+      align-items: center;
+      padding: 14px;
+      border-radius: 10px;
+      transition: background 0.2s ease;
+    }
+
+    .setting-item:hover {
+      background: #f0f0ff;
+    }
+
+    .setting-icon {
+      width: 20px;
+      margin-right: 12px;
+      font-size: 20px;
+      color: #a691ff;
+    }
+
+    .setting-title {
+      font-size: 15px;
+      color: #333;
+      flex: 1;
+    }
+
+    .setting-arrow {
+      font-size: 14px;
+      color: #aaa;
+    }
+
+    /* 退出登录按钮 */
+    .logout-btn {
+      display: block;
+      width: 90%;
+      margin: 24px auto;
+      padding: 14px;
+      text-align: center;
+      font-size: 16px;
+      color: #a691ff;
+      border: 1px solid #dcd2ff;
+      border-radius: 10px;
+      background: white;
+      transition: all 0.3s ease;
+    }
+
+    .logout-btn:hover {
+      background-color: #ebe6ff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="me-container">
+
+  <!-- 用户信息头部 -->
+  <div class="profile-header">
+    <div class="avatar" title="点击更换头像"></div>
+
+    <div class="user-info">
+      <div class="username">张三</div>
+      <div class="signature">热爱生活，喜欢写代码</div>
+      <div class="online-status">
+        <span class="status-dot"></span> 当前在线
+      </div>
+    </div>
+
+    <!-- 顶部右侧图标装饰 -->
+    <div style="display: flex; flex-direction: column; align-items: flex-end;">
+      <div class="qrcode-icon" title="生成动态二维码">🧩</div>
+      <button class="edit-profile-btn" @click="editProfile">编辑资料</button>
+    </div>
+  </div>
+
+  <!-- 设置项 -->
+  <div class="section">
+    <h3>账号设置</h3>
+
+    <div class="setting-item">
+      <span class="setting-icon">👤</span>
+      <span class="setting-title">个人信息</span>
+      <span class="setting-arrow">→</span>
+    </div>
+
+    <div class="setting-item">
+      <span class="setting-icon">🔒</span>
+      <span class="setting-title">密码安全</span>
+      <span class="setting-arrow">→</span>
+    </div>
+
+    <div class="setting-item">
+      <span class="setting-icon">🔔</span>
+      <span class="setting-title">消息通知</span>
+      <span class="setting-arrow">→</span>
+    </div>
+
+    <div class="setting-item">
+      <span class="setting-icon">🖼️</span>
+      <span class="setting-title">主题与外观</span>
+      <span class="setting-arrow">→</span>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>社交设置</h3>
+
+    <div class="setting-item">
+      <span class="setting-icon">👥</span>
+      <span class="setting-title">黑名单管理</span>
+      <span class="setting-arrow">→</span>
+    </div>
+
+    <div class="setting-item">
+      <span class="setting-icon">💬</span>
+      <span class="setting-title">聊天记录备份</span>
+      <span class="setting-arrow">→</span>
+    </div>
+
+    <div class="setting-item">
+      <span class="setting-icon">📁</span>
+      <span class="setting-title">文件管理</span>
+      <span class="setting-arrow">→</span>
+    </div>
+  </div>
+
+  <!-- 退出登录 -->
+  <button class="logout-btn">退出登录</button>
+
+</div>
+
+</body>
+</html>

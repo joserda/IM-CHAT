@@ -1,0 +1,57 @@
+---
+description: 
+globs: 
+alwaysApply: false
+---
+# Development Standards and Technology Stack
+# You should speak to me in Chinese
+
+## Technology Stack
+
+### Back-End
+- **Spring Boot**: Primary framework for building robust Java applications
+- **Redis**: For caching and session management
+- **Netty**: For high-performance networking and real-time communication
+- **Mybatis/MybatisPlus**: For database access and ORM
+- **sa-token/JWT**: For authentication and authorization
+- **SMTP Protocol**: For email services
+- **Aliyun OSS**: For cloud storage solutions
+
+### Front-End
+- **uni-app**: For cross-platform application development
+- **Vue 3**: With Composition API for reactive UI components
+- **JavaScript**: Core language for front-end development
+
+## Development Guidelines
+
+### General Principles
+- Prioritize simple, clear, and understandable code over complexity
+- Avoid unnecessary abstraction and over-engineering
+- Add meaningful comments for complex logic or design decisions
+- Follow established design patterns and conventions
+
+### Back-End Development
+- Implement proper error handling and validation
+- Use appropriate caching strategies with Redis
+- Follow RESTful API design principles
+- Ensure secure authentication using JWT or sa-token
+- Document APIs comprehensively
+
+### Front-End Development
+- Utilize Vue 3 Composition API for component logic
+- Leverage uni-app built-in components and APIs for cross-platform compatibility
+- Test and adapt for multi-platform compatibility (H5, mini-programs, App)
+- Use established icon libraries (Font Awesome, Iconfont) instead of custom SVG
+- Implement responsive design for different device sizes
+
+### Integration
+- Ensure seamless front-end and back-end integration
+- Implement comprehensive API error handling
+- Optimize data transfer between client and server
+
+### Testing
+- Write unit tests for critical functionality
+- Conduct cross-platform testing for front-end applications
+- Perform performance testing for high-load components
+
+

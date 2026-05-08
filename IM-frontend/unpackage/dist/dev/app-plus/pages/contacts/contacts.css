@@ -1,0 +1,659 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.tab-bar-container[data-v-6def6a3b] {
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #ffffff;
+  box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.06);
+  z-index: 999;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  height: 3.4375rem;
+  /* 保持固定高度 */
+  box-sizing: content-box;
+  /* 确保padding不影响高度 */
+  padding-bottom: env(safe-area-inset-bottom);
+  /* 使用iOS安全区域 */
+  transition: transform 0.2s ease;
+  transform: translate3d(0, 0, 0);
+  /* 增强硬件加速 */
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-transform: translateZ(0);
+  /* iOS特有样式 */
+  /* Android特有样式 */
+}
+@supports (-webkit-overflow-scrolling: touch) {
+.tab-bar-container[data-v-6def6a3b] {
+    background-color: rgba(255, 255, 255, 0.95);
+    -webkit-backdrop-filter: blur(10px);
+            backdrop-filter: blur(10px);
+}
+}
+@supports not (-webkit-overflow-scrolling: touch) {
+.tab-bar-container[data-v-6def6a3b] {
+    background-color: #ffffff;
+    transform: translate3d(0, 0, 0);
+}
+}
+.tab-item[data-v-6def6a3b] {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 2.8125rem;
+  padding: 0.3125rem 0;
+  position: relative;
+  overflow: hidden;
+  /* 避免内容溢出 */
+  touch-action: manipulation;
+  /* 优化触摸响应 */
+  -webkit-tap-highlight-color: transparent;
+  /* 移除触摸高亮 */
+  /* 活跃状态时添加轻微的弹跳动画 */
+}
+.tab-item[data-v-6def6a3b]::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: transparent;
+  transition: background-color 0.15s ease;
+}
+.tab-item[data-v-6def6a3b]:active::after {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.tab-item.active[data-v-6def6a3b] {
+  animation: tabBounce-6def6a3b 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes tabBounce-6def6a3b {
+0%, 100% {
+    transform: translateY(0);
+}
+40% {
+    transform: translateY(-0.125rem);
+}
+80% {
+    transform: translateY(-0.0625rem);
+}
+}
+.tab-icon[data-v-6def6a3b] {
+  position: relative;
+  margin-bottom: 0.1875rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 1.5625rem;
+  width: 1.5625rem;
+}
+.icon-image[data-v-6def6a3b] {
+  width: 1.4375rem;
+  height: 1.4375rem;
+  transform: translateZ(0);
+  /* 硬件加速 */
+  will-change: transform, opacity;
+  transition: transform 0.2s ease;
+}
+.badge[data-v-6def6a3b] {
+  position: absolute;
+  top: -0.25rem;
+  right: -0.4375rem;
+  background-color: #ff5252;
+  color: #ffffff;
+  font-size: 0.625rem;
+  height: 1rem;
+  min-width: 1rem;
+  padding: 0 0.1875rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(255, 82, 82, 0.2);
+  transform: scale(0.95) translateZ(0);
+  will-change: transform, opacity;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  z-index: 1;
+  /* 添加脉冲动画，提高用户注意度 */
+  animation: badgePulse-6def6a3b 2s infinite;
+}
+@keyframes badgePulse-6def6a3b {
+0% {
+    transform: scale(0.95) translateZ(0);
+}
+50% {
+    transform: scale(1.05) translateZ(0);
+}
+100% {
+    transform: scale(0.95) translateZ(0);
+}
+}
+.tab-text[data-v-6def6a3b] {
+  font-size: 0.6875rem;
+  color: #999999;
+  line-height: 1;
+  text-align: center;
+  transition: all 0.25s ease;
+  transform: translateZ(0);
+  will-change: color, font-weight;
+  width: 100%;
+}
+.tab-text.active-text[data-v-6def6a3b] {
+  color: #a691ff;
+  font-weight: 500;
+  transform: scale(1.02) translateZ(0);
+}
+.tab-item.active .icon-image[data-v-6def6a3b] {
+  transform: translateY(-0.0625rem) scale(1.05) translateZ(0);
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.action-menu-container[data-v-07544008] {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  visibility: hidden;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.action-menu-container.is-visible[data-v-07544008] {
+  visibility: visible;
+  opacity: 1;
+}
+.mask[data-v-07544008] {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+.menu-panel[data-v-07544008] {
+  position: absolute;
+  width: 7.8125rem;
+  background-color: transparent;
+  display: flex;
+  flex-direction: column;
+  transform: translateY(-0.3125rem) scale(0.95);
+  /* 调整起始位置和缩放 */
+  opacity: 0;
+  animation: fade-in-scale-07544008 0.2s forwards;
+}
+.menu-panel.bottom-panel[data-v-07544008] {
+  width: 100%;
+  height: 25vh;
+  /* 占据屏幕高度的1/4 */
+  background-color: #fff;
+  border-radius: 0.625rem 0.625rem 0 0;
+  box-shadow: 0 -0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+  bottom: 0;
+  left: 0;
+  right: 0;
+  transform: translateY(100%);
+  animation: slide-up-07544008 0.3s forwards;
+}
+.menu-panel.bottom-panel .menu-list[data-v-07544008] {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.625rem 0.625rem 0 0;
+  display: flex;
+  flex-direction: column;
+}
+.menu-panel.bottom-panel .menu-item[data-v-07544008] {
+  flex: 1;
+  justify-content: center;
+  border-radius: 0;
+}
+@keyframes slide-up-07544008 {
+to {
+    transform: translateY(0);
+    opacity: 1;
+}
+}
+@keyframes fade-in-scale-07544008 {
+to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+}
+.menu-list[data-v-07544008] {
+  background-color: #fff;
+  border-radius: 0.3125rem;
+  overflow: hidden;
+  box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.15);
+}
+.menu-item[data-v-07544008] {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 0.625rem;
+  border-bottom: 0.0625rem solid #f5f5f5;
+}
+.menu-item[data-v-07544008]:last-child {
+  border-bottom: none;
+}
+.menu-item[data-v-07544008]:active {
+  background-color: #f5f5f5;
+}
+.menu-item .item-icon[data-v-07544008] {
+  margin-right: 0.5rem;
+  color: #a691ff;
+  font-size: 1rem;
+  width: 1.25rem;
+  text-align: center;
+}
+.menu-item .item-text[data-v-07544008] {
+  font-size: 0.875rem;
+  color: #333;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.contacts-container[data-v-90a1bbf6] {
+  min-height: 100vh;
+  background-color: #f8f9fa;
+  padding-bottom: calc(3.4375rem + env(safe-area-inset-bottom));
+  /* 为底部TabBar留出空间 */
+  position: relative;
+  box-sizing: border-box;
+  /* 添加性能优化 */
+  will-change: transform;
+  transform: translateZ(0);
+}
+.header[data-v-90a1bbf6] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.625rem 0.9375rem;
+  padding-top: calc(var(--status-bar-height) + 0.625rem);
+  /* 增加顶部安全区域 */
+  background-color: #fff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+  /* 添加性能优化 */
+  will-change: transform;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  z-index: 10;
+}
+.header .title[data-v-90a1bbf6] {
+  font-size: 1.125rem;
+  font-weight: bold;
+  color: #333;
+}
+.header .header-right[data-v-90a1bbf6] {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header .header-right .fa-icon[data-v-90a1bbf6] {
+  font-size: 1.4375rem;
+  color: #a691ff;
+  padding: 0.25rem;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+.header .header-right .fa-icon[data-v-90a1bbf6]:active {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.tabs[data-v-90a1bbf6] {
+  display: flex;
+  background-color: white;
+  border-bottom: 0.0625rem solid #f0f0f0;
+  margin-bottom: 0.625rem;
+  /* 添加性能优化 */
+  will-change: transform;
+  transform: translateZ(0);
+}
+.tabs .tab-item[data-v-90a1bbf6] {
+  flex: 1;
+  padding: 0.625rem 0;
+  text-align: center;
+  font-size: 0.9375rem;
+  color: #666;
+  position: relative;
+  transition: color 0.2s ease;
+}
+.tabs .tab-item[data-v-90a1bbf6]:active {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+.tabs .tab-item.active[data-v-90a1bbf6] {
+  color: #a691ff;
+  font-weight: 500;
+}
+.tabs .tab-item.active[data-v-90a1bbf6]::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 25%;
+  width: 50%;
+  height: 0.125rem;
+  background-color: #a691ff;
+  border-radius: 0.0625rem;
+}
+.tabs .tab-item .badge[data-v-90a1bbf6] {
+  position: absolute;
+  top: 0.3125rem;
+  right: 25%;
+  background-color: #ff6b6b;
+  color: white;
+  font-size: 0.625rem;
+  min-width: 0.9375rem;
+  height: 0.9375rem;
+  border-radius: 0.46875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(100%);
+  padding: 0 0.1875rem;
+}
+.search-bar[data-v-90a1bbf6] {
+  padding: 0.5rem 0.9375rem;
+  background-color: white;
+  /* 添加性能优化 */
+  will-change: transform;
+  transform: translateZ(0);
+}
+.search-bar .search-input-container[data-v-90a1bbf6] {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.search-bar .search-input-container .search-icon[data-v-90a1bbf6] {
+  position: absolute;
+  left: 0.625rem;
+  color: #999;
+  font-size: 0.875rem;
+}
+.search-bar .search-input-container .search-input[data-v-90a1bbf6] {
+  flex: 1;
+  height: 2.1875rem;
+  background-color: #f5f5f5;
+  border-radius: 1.09375rem;
+  padding: 0 2.1875rem 0 1.875rem;
+  font-size: 0.875rem;
+}
+.search-bar .search-input-container .clear-btn[data-v-90a1bbf6] {
+  position: absolute;
+  right: 0.625rem;
+  color: #999;
+  font-size: 0.875rem;
+  font-family: "Font Awesome 5 Free";
+  z-index: 2;
+}
+.loading-container[data-v-90a1bbf6] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.125rem 0;
+}
+.loading-container .loading-spinner[data-v-90a1bbf6] {
+  width: 1.875rem;
+  height: 1.875rem;
+  border: 0.125rem solid rgba(166, 145, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: #a691ff;
+  animation: spin-90a1bbf6 0.8s linear infinite;
+  margin-bottom: 0.625rem;
+}
+@keyframes spin-90a1bbf6 {
+0% {
+    transform: rotate(0deg);
+}
+100% {
+    transform: rotate(360deg);
+}
+}
+.loading-container .loading-text[data-v-90a1bbf6] {
+  font-size: 0.875rem;
+  color: #999;
+}
+.not-logged-in[data-v-90a1bbf6] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.125rem 1.25rem;
+}
+.not-logged-in .login-prompt[data-v-90a1bbf6] {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1.25rem;
+}
+.not-logged-in .login-btn[data-v-90a1bbf6] {
+  width: 60%;
+  height: 2.5rem;
+  line-height: 2.5rem;
+  background-color: #a691ff;
+  color: #fff;
+  font-size: 0.875rem;
+  border-radius: 0.25rem;
+}
+.empty-container[data-v-90a1bbf6] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3.125rem 1.25rem;
+}
+.empty-container .empty-text[data-v-90a1bbf6] {
+  font-size: 1rem;
+  color: #999;
+  margin-bottom: 0.9375rem;
+}
+.empty-container .add-btn[data-v-90a1bbf6] {
+  background-color: #a691ff;
+  color: white;
+  font-size: 0.875rem;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.25rem;
+  border: none;
+}
+.empty-container .add-btn[data-v-90a1bbf6]:active {
+  background-color: #9582e0;
+}
+.contact-list[data-v-90a1bbf6] {
+  padding: 0 0.9375rem;
+}
+.contact-list .contact-item[data-v-90a1bbf6] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem 0;
+  border-bottom: 0.0625rem solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+.contact-list .contact-item[data-v-90a1bbf6]:active {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+.contact-list .contact-item .left[data-v-90a1bbf6] {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+.contact-list .contact-item .left .avatar[data-v-90a1bbf6] {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 1.375rem;
+  margin-right: 0.625rem;
+  background-color: #f0f0f0;
+}
+.contact-list .contact-item .left .info[data-v-90a1bbf6] {
+  display: flex;
+  flex-direction: column;
+}
+.contact-list .contact-item .left .info .name[data-v-90a1bbf6] {
+  font-size: 0.9375rem;
+  color: #333;
+  margin-bottom: 0.125rem;
+}
+.contact-list .contact-item .left .info .description[data-v-90a1bbf6], .contact-list .contact-item .left .info .members[data-v-90a1bbf6] {
+  font-size: 0.75rem;
+  color: #999;
+}
+.contact-list .contact-item .actions .more-btn[data-v-90a1bbf6] {
+  width: 1.875rem;
+  height: 1.875rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  transition: opacity 0.2s ease;
+}
+.contact-list .contact-item .actions .more-btn[data-v-90a1bbf6]::after {
+  border: none;
+}
+.contact-list .contact-item .actions .more-btn[data-v-90a1bbf6]:active {
+  opacity: 0.7;
+}
+.contact-list .contact-item .actions .more-btn .fa-icon[data-v-90a1bbf6] {
+  font-size: 0.875rem;
+  color: #999;
+}
+.request-list[data-v-90a1bbf6] {
+  padding: 0 0.9375rem;
+}
+.request-list .request-item[data-v-90a1bbf6] {
+  padding: 0.625rem 0;
+  border-bottom: 0.0625rem solid #f0f0f0;
+  transition: background-color 0.2s ease;
+}
+.request-list .request-item[data-v-90a1bbf6]:active {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+.request-list .request-item .request-info[data-v-90a1bbf6] {
+  display: flex;
+  margin-bottom: 0.625rem;
+}
+.request-list .request-item .request-info .avatar[data-v-90a1bbf6] {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 1.375rem;
+  margin-right: 0.625rem;
+  background-color: #f0f0f0;
+}
+.request-list .request-item .request-info .details[data-v-90a1bbf6] {
+  flex: 1;
+}
+.request-list .request-item .request-info .details .user-info[data-v-90a1bbf6] {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.25rem;
+}
+.request-list .request-item .request-info .details .user-info .name[data-v-90a1bbf6] {
+  font-size: 0.9375rem;
+  color: #333;
+}
+.request-list .request-item .request-info .details .user-info .time[data-v-90a1bbf6] {
+  font-size: 0.75rem;
+  color: #999;
+}
+.request-list .request-item .request-info .details .message[data-v-90a1bbf6] {
+  font-size: 0.8125rem;
+  color: #666;
+}
+.request-list .request-item .request-actions[data-v-90a1bbf6] {
+  display: flex;
+  justify-content: flex-end;
+}
+.request-list .request-item .request-actions uni-button[data-v-90a1bbf6] {
+  min-width: 3.75rem;
+  height: 1.875rem;
+  line-height: 1.875rem;
+  font-size: 0.8125rem;
+  margin-left: 0.625rem;
+  border-radius: 0.9375rem;
+  transition: opacity 0.2s ease;
+}
+.request-list .request-item .request-actions uni-button[data-v-90a1bbf6]:active {
+  opacity: 0.8;
+}
+.request-list .request-item .request-actions uni-button.accept-btn[data-v-90a1bbf6] {
+  background-color: #a691ff;
+  color: white;
+  border: none;
+}
+.request-list .request-item .request-actions uni-button.reject-btn[data-v-90a1bbf6] {
+  background-color: white;
+  color: #999;
+  border: 0.0625rem solid #ddd;
+}

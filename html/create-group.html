@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 创建群聊</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 顶部导航栏 */
+    .navbar {
+      background-color: white;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      z-index: 1000;
+    }
+
+    .nav-left,
+    .nav-right {
+      display: flex;
+      align-items: center;
+      font-size: 16px;
+      color: #a691ff;
+    }
+
+    .nav-left:hover,
+    .nav-right:hover {
+      color: #8e76e5;
+    }
+
+    .nav-title {
+      flex: 1;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    /* 表单区域 */
+    .group-form {
+      padding: 20px;
+      background: white;
+      margin-bottom: 10px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label.form-label {
+      display: block;
+      font-size: 15px;
+      font-weight: 500;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    input[type="text"],
+    textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+      background-color: #f9f9ff;
+    }
+
+    input:focus,
+    textarea:focus {
+      border-color: #a691ff;
+      box-shadow: 0 0 0 2px rgba(166, 145, 255, 0.2);
+    }
+
+    textarea {
+      resize: vertical;
+      height: 80px;
+    }
+
+    /* 群头像上传 */
+    .avatar-preview {
+      width: 60px;
+      height: 60px;
+      border-radius: 12px;
+      background-image: url('../icons/icon_group_chat.png');
+      background-size: cover;
+      background-position: center;
+      margin: auto;
+      margin-bottom: 10px;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .avatar-preview::after {
+      content: '📷';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      background: rgba(0, 0, 0, 0.5);
+      color: white;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      border-radius: 50%;
+    }
+
+    /* 成员展示区 */
+    .contact-select {
+      background: white;
+      padding: 16px 20px;
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+      border-top: 1px solid #eee;
+      border-bottom: 1px solid #eee;
+    }
+
+    .selected-members {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 16px 20px;
+      background-color: #f9f9ff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .member-chip {
+      display: flex;
+      align-items: center;
+      background-color: #ebe6ff;
+      border-radius: 20px;
+      padding: 4px 12px;
+      font-size: 14px;
+      color: #555;
+      position: relative;
+    }
+
+    .member-chip .remove-icon {
+      margin-left: 8px;
+      font-size: 14px;
+      color: #aaa;
+      cursor: pointer;
+    }
+
+    .chip-avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+      margin-right: 6px;
+      display: inline-block;
+    }
+
+    /* 联系人列表 */
+    .contact-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px 20px;
+      background-color: #f4f4fc;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid #f0f0ff;
+      cursor: pointer;
+    }
+
+    .contact-name {
+      font-size: 15px;
+      color: #333;
+    }
+
+    .checkbox {
+      width: 20px;
+      height: 20px;
+      border: 2px solid #ccc;
+      border-radius: 50%;
+      display: inline-block;
+      transition: background-color 0.2s ease;
+      cursor: pointer;
+    }
+
+    .checkbox.checked {
+      background-color: #a691ff;
+    }
+
+    /* 底部按钮 */
+    .bottom-actions {
+      padding: 20px;
+      background: white;
+      border-top: 1px solid #eee;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      color: white;
+      background-color: #a691ff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #8e76e5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <div class="nav-left" onclick="goBack()">← 返回</div>
+  <div class="nav-title">创建群聊</div>
+  <div class="nav-right" onclick="submitGroup()">完成</div>
+</div>
+
+<!-- 群信息输入 -->
+<div class="group-form">
+
+  <!-- 群头像 -->
+  <div style="text-align: center;">
+    <div class="avatar-preview" title="点击更换群头像"></div>
+    <p style="color: #888; font-size: 14px;">点击上方头像上传新图片</p>
+  </div>
+
+  <!-- 群名称 -->
+  <div class="form-group">
+    <label for="groupName" class="form-label">群名称</label>
+    <input type="text" id="groupName" placeholder="请输入群名称" />
+  </div>
+
+  <!-- 群公告 -->
+  <div class="form-group">
+    <label for="groupDesc" class="form-label">群公告（可选）</label>
+    <textarea id="groupDesc" placeholder="可以留空或添加群介绍..."></textarea>
+  </div>
+</div>
+
+<!-- 已选成员 -->
+<div class="contact-select">已选成员</div>
+<div class="selected-members" id="selectedMembers">
+  <div class="member-chip">
+    <span class="chip-avatar"></span>张三
+    <span class="remove-icon" onclick="removeMember(this)">×</span>
+  </div>
+</div>
+
+<!-- 可选联系人 -->
+<div class="contact-select">可选联系人</div>
+<div class="contact-list" id="contactList">
+  <div class="contact-item" onclick="toggleSelect(this)">
+    <span class="chip-avatar" style="background-image: url('../icons/icon_person_profile.png');"></span>
+    <span class="contact-name">李四</span>
+    <span class="checkbox"></span>
+  </div>
+
+  <div class="contact-item" onclick="toggleSelect(this)">
+    <span class="chip-avatar" style="background-image: url('../icons/icon_person_profile.png');"></span>
+    <span class="contact-name">王五</span>
+    <span class="checkbox"></span>
+  </div>
+
+  <div class="contact-item" onclick="toggleSelect(this)">
+    <span class="chip-avatar" style="background-image: url('../icons/icon_person_profile.png');"></span>
+    <span class="contact-name">赵六</span>
+    <span class="checkbox"></span>
+  </div>
+</div>
+
+<!-- 底部提交 -->
+<div class="bottom-actions">
+  <button class="submit-btn" onclick="submitGroup()">完成创建</button>
+</div>
+
+<script>
+  function goBack() {
+    window.history.back();
+  }
+
+  function submitGroup() {
+    const selected = document.querySelectorAll('.checkbox.checked');
+    if (selected.length === 0) {
+      alert('请至少选择一位好友加入群聊。');
+      return;
+    }
+    alert('群聊创建成功！');
+    // 实际开发中跳转到聊天页或群设置页
+  }
+
+  function toggleSelect(item) {
+    const checkbox = item.querySelector('.checkbox');
+    checkbox.classList.toggle('checked');
+    updateSelectedMembers();
+  }
+
+  function removeMember(el) {
+    el.parentElement.remove();
+    updateSelectedMembers();
+  }
+
+  function updateSelectedMembers() {
+    const items = document.querySelectorAll('#contactList .contact-item');
+    const selectedContainer = document.getElementById('selectedMembers');
+
+    selectedContainer.innerHTML = '';
+
+    items.forEach(item => {
+      const checkbox = item.querySelector('.checkbox');
+      if (checkbox.classList.contains('checked')) {
+        const name = item.querySelector('.contact-name').innerText;
+        const chip = document.createElement('div');
+        chip.className = 'member-chip';
+        chip.innerHTML = `
+          <span class="chip-avatar" style="background-image: url('../icons/icon_person_profile.png');"></span>${name}
+          <span class="remove-icon" onclick="removeMember(this)">×</span>
+        `;
+        selectedContainer.appendChild(chip);
+      }
+    });
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 添加联系人</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 导航栏 */
+    .navbar {
+      background-color: white;
+      padding: 16px 20px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    }
+
+    /* 切换标签 */
+    .tab-switch {
+      display: flex;
+      background: white;
+      justify-content: space-around;
+      padding: 12px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .tab-switch button {
+      font-size: 16px;
+      padding: 6px 20px;
+      border: none;
+      background: none;
+      color: #777;
+      border-bottom: 2px solid transparent;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+
+    .tab-switch button.active {
+      color: #a691ff;
+      border-bottom: 2px solid #a691ff;
+      font-weight: bold;
+    }
+
+    /* 搜索区域 */
+    .search-bar {
+      padding: 16px 20px;
+      background-color: white;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-size: 15px;
+      outline: none;
+      background-color: #f9f9ff;
+      transition: border-color 0.3s ease;
+    }
+
+    .search-input:focus {
+      border-color: #a691ff;
+      box-shadow: 0 0 0 2px rgba(166, 145, 255, 0.2);
+    }
+
+    /* 结果列表 */
+    .results-container {
+      padding: 0 20px;
+    }
+
+    .result-item {
+      display: flex;
+      align-items: center;
+      background: white;
+      padding: 16px;
+      margin-top: 10px;
+      border-radius: 10px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.04);
+    }
+
+    .result-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background-color: #ccc;
+      background-image: url('../icons/icon_person_profile.png');
+      background-size: cover;
+      background-position: center;
+      margin-right: 16px;
+    }
+
+    .result-info {
+      flex: 1;
+      overflow: hidden;
+    }
+
+    .result-name {
+      font-size: 16px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 6px;
+    }
+
+    .result-desc {
+      font-size: 14px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .send-btn {
+      padding: 10px 16px;
+      font-size: 14px;
+      color: white;
+      background-color: #a691ff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .send-btn:hover {
+      background-color: #8e76e5;
+    }
+
+    /* 默认隐藏群聊相关字段 */
+    .group-fields {
+      display: none;
+    }
+
+    .bottom-actions {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .logout-btn {
+      display: block;
+      width: 90%;
+      margin: auto;
+      padding: 14px;
+      text-align: center;
+      font-size: 16px;
+      color: #a691ff;
+      border: 1px solid #dcd2ff;
+      border-radius: 10px;
+      background: white;
+      transition: background-color 0.3s ease;
+    }
+
+    .logout-btn:hover {
+      background-color: #ebe6ff;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">添加联系人</div>
+
+<!-- 切换标签 -->
+<div class="tab-switch">
+  <button type="button" class="active" onclick="switchTab('friend')">添加好友</button>
+  <button type="button" onclick="switchTab('group')">加入群聊</button>
+</div>
+
+<!-- 搜索区域 -->
+<div class="search-bar">
+  <input type="text" id="searchInput" class="search-input" placeholder="输入对方邮箱或用户名..." />
+</div>
+
+<!-- 搜索结果展示 -->
+<div class="results-container" id="resultsContainer">
+  <!-- 搜索结果将通过 JS 插入到这里 -->
+  <p style="padding: 20px; text-align: center; color: #aaa;">请输入内容进行搜索</p>
+</div>
+
+<!-- 底部操作区（仅在群聊模式） -->
+<div class="bottom-actions group-fields" id="groupActions">
+  <button class="send-btn" onclick="joinGroup()">立即加入</button>
+</div>
+
+<script>
+  const searchInput = document.getElementById('searchInput');
+  const resultsContainer = document.getElementById('resultsContainer');
+  const tabs = document.querySelectorAll('.tab-switch button');
+  const groupFields = document.querySelector('.group-fields');
+
+  // 切换 Tab
+  function switchTab(type) {
+    tabs.forEach(tab => tab.classList.remove('active'));
+    if (type === 'friend') {
+      tabs[0].classList.add('active');
+      groupFields.style.display = 'none';
+      searchInput.placeholder = '输入对方邮箱或用户名...';
+    } else {
+      tabs[1].classList.add('active');
+      groupFields.style.display = 'block';
+      searchInput.placeholder = '输入群名或群号...';
+    }
+    resultsContainer.innerHTML = '<p style="padding: 20px; text-align: center; color: #aaa;">请输入内容进行搜索</p>';
+  }
+
+  // 模拟搜索功能
+  searchInput.addEventListener('input', () => {
+    const query = searchInput.value.trim();
+    if (!query) return;
+
+    const isGroup = document.querySelector('.tab-switch button.active').innerText.includes('群聊');
+
+    resultsContainer.innerHTML = '';
+
+    // 示例数据（可替换为真实接口）
+    const result = document.createElement('div');
+    result.className = 'result-item';
+
+    const avatar = document.createElement('div');
+    avatar.className = 'result-avatar';
+    if (isGroup) {
+      avatar.style.backgroundImage = "url('../icons/icon_group_chat.png')";
+    } else {
+      avatar.style.backgroundImage = "url('../icons/icon_person_profile.png')";
+    }
+
+    const info = document.createElement('div');
+    info.className = 'result-info';
+
+    const name = document.createElement('div');
+    name.className = 'result-name';
+    name.innerText = isGroup ? '测试群 A' : '张三';
+
+    const desc = document.createElement('div');
+    desc.className = 'result-desc';
+    desc.innerText = isGroup ? '当前在线：15人' : '热爱生活，喜欢写代码';
+
+    const btn = document.createElement('button');
+    btn.className = 'send-btn';
+    btn.innerText = isGroup ? '加入群聊' : '发送申请';
+
+    btn.onclick = () => alert(isGroup ? '已申请加入群聊！' : '已发送好友请求！');
+
+    info.appendChild(name);
+    info.appendChild(desc);
+    info.appendChild(btn);
+
+    result.appendChild(avatar);
+    result.appendChild(info);
+    resultsContainer.appendChild(result);
+  });
+
+  // 默认加载时显示好友标签
+  window.onload = () => switchTab('friend');
+</script>
+
+</body>
+</html>

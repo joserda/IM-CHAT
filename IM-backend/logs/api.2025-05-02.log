@@ -1,0 +1,964 @@
+2025-05-02 17:38:56.075 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST /api/auth/request-email-code, Headers: [host: localhost:8080, connection: keep-alive, content-length: 29, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 17:38:56.117 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response: POST /api/auth/request-email-code completed in 43ms with status 500
+2025-05-02 17:38:56.117 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"message":"服务器内部错误"}
+2025-05-02 17:41:46.643 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS /api/auth/request-email-code, Headers: [host: localhost:8080, connection: keep-alive, accept: */*, access-control-request-method: POST, access-control-request-headers: content-type, origin: http://localhost:5173, user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-fetch-mode: cors, sec-fetch-site: same-site, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: [email=2312892148@qq.com, ]
+2025-05-02 17:41:46.644 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response: OPTIONS /api/auth/request-email-code completed in 1ms with status 200
+2025-05-02 17:41:46.649 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST /api/auth/request-email-code, Headers: [host: localhost:8080, connection: keep-alive, content-length: 0, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: [email=2312892148@qq.com, ]
+2025-05-02 17:41:48.704 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response: POST /api/auth/request-email-code completed in 2055ms with status 200
+2025-05-02 17:41:48.704 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"code":200,"message":"操作成功","data":null}
+2025-05-02 17:41:54.442 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS /api/auth/login-with-code, Headers: [host: localhost:8080, connection: keep-alive, accept: */*, access-control-request-method: POST, access-control-request-headers: content-type, origin: http://localhost:5173, user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-fetch-mode: cors, sec-fetch-site: same-site, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 17:41:54.443 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response: OPTIONS /api/auth/login-with-code completed in 1ms with status 200
+2025-05-02 17:41:54.447 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST /api/auth/login-with-code, Headers: [host: localhost:8080, connection: keep-alive, content-length: 45, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 17:41:54.452 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response: POST /api/auth/login-with-code completed in 6ms with status 500
+2025-05-02 17:41:54.453 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login-with-code]: {"message":"服务器内部错误"}
+2025-05-02 17:59:26.513 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST /api/auth/login, Headers: [host: localhost:8080, connection: keep-alive, content-length: 51, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 17:59:26.921 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response: POST /api/auth/login completed in 408ms with status 200
+2025-05-02 17:59:26.922 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 17:59:26.922 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"50a5640c-c195-4414-b938-8849bb5e5ae5","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:00:25.781 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST /api/auth/login, Headers: [host: localhost:8080, connection: keep-alive, content-length: 51, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 18:00:25.858 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response: POST /api/auth/login completed in 77ms with status 200
+2025-05-02 18:00:25.858 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:00:25.858 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"f1b56973-4833-4f89-9f9a-9996ee747f3c","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:00:25.946 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS /api/users/current, Headers: [host: localhost:8080, connection: keep-alive, accept: */*, access-control-request-method: GET, access-control-request-headers: content-type, origin: http://localhost:5173, user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-fetch-mode: cors, sec-fetch-site: same-site, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 18:00:25.946 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response: OPTIONS /api/users/current completed in 0ms with status 200
+2025-05-02 18:00:25.951 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET /api/users/current, Headers: [host: localhost:8080, connection: keep-alive, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 18:00:25.961 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response: GET /api/users/current completed in 10ms with status 401
+2025-05-02 18:00:25.961 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:07:32.639 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET /api/users/current, Headers: [host: localhost:8080, connection: keep-alive, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 18:07:32.640 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response: GET /api/users/current completed in 2ms with status 401
+2025-05-02 18:07:32.640 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:07:48.200 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET /api/users/current, Headers: [host: localhost:8080, connection: keep-alive, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 18:07:48.204 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response: GET /api/users/current completed in 4ms with status 401
+2025-05-02 18:07:48.204 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:08:19.651 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET /api/users/current, Headers: [host: localhost:8080, connection: keep-alive, sec-ch-ua-platform: "Windows", user-agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36 Edg/135.0.0.0, sec-ch-ua: "Microsoft Edge";v="135", "Not-A.Brand";v="8", "Chromium";v="135", content-type: application/json, sec-ch-ua-mobile: ?0, accept: */*, origin: http://localhost:5173, sec-fetch-site: same-site, sec-fetch-mode: cors, sec-fetch-dest: empty, referer: http://localhost:5173/, accept-encoding: gzip, deflate, br, zstd, accept-language: zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6, ], Params: []
+2025-05-02 18:08:19.654 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response: GET /api/users/current completed in 3ms with status 401
+2025-05-02 18:08:19.655 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:15:51.792 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:15:52.227 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:15:52.229 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:15:52.230 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"8b079c1a-6dee-4e87-90e0-44fa03f1990e","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:17:59.860 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:17:59.942 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:17:59.943 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:17:59.943 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"86eb07d3-6a1d-4985-b0f4-feae0faedf9d","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:20:27.469 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:20:27.547 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:20:27.547 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:20:27.547 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"4e36b498-4a80-484b-8029-16f0dc804bbf","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:20:29.095 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS -> /api/users/current, Params: []
+
+2025-05-02 18:20:29.095 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:OPTIONS; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 18:20:29.102 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:20:29.109 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:20:29.109 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:26:49.360 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS -> /api/auth/login, Params: []
+
+2025-05-02 18:26:49.361 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:OPTIONS; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:26:49.364 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:26:49.443 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:26:49.443 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:26:49.443 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"1e814ef1-b909-4a17-a799-5a68fa7e9612","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:26:49.448 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:26:49.450 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:26:49.450 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:28:09.394 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:28:09.397 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:28:09.397 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:28:26.212 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS -> /api/auth/request-email-code, Params: [email=2312892148@qq.com, ]
+
+2025-05-02 18:28:26.212 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:OPTIONS; 路径:/api/auth/request-email-code; 状态码:status 200.
+
+2025-05-02 18:28:26.215 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/request-email-code, Params: [email=2312892148@qq.com, ]
+
+2025-05-02 18:28:28.210 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/request-email-code; 状态码:status 200.
+
+2025-05-02 18:28:28.211 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"code":200,"message":"操作成功","data":null}
+2025-05-02 18:28:34.641 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS -> /api/auth/login-with-code, Params: [email=2312892148@qq.com, code=536661, ]
+
+2025-05-02 18:28:34.641 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:OPTIONS; 路径:/api/auth/login-with-code; 状态码:status 200.
+
+2025-05-02 18:28:34.644 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login-with-code, Params: [email=2312892148@qq.com, code=536661, ]
+
+2025-05-02 18:28:34.655 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login-with-code; 状态码:status 200.
+
+2025-05-02 18:28:34.655 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login-with-code]: {"code":200,"message":"操作成功","data":{"token":"93ea0e81-eb12-4306-a64d-0c1f0fa58af5","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:28:34.661 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:28:34.662 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:28:34.663 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:30:08.264 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:30:08.267 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:30:08.267 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:30:18.598 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:30:18.601 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:30:18.601 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:30:28.286 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:30:28.288 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:30:28.288 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:30:48.753 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:30:48.756 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:30:48.756 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:31:15.198 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:31:15.200 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:31:15.200 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:31:26.359 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:31:26.361 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:31:26.361 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:31:42.572 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:31:42.574 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:31:42.574 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:31:42.586 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:31:42.588 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:31:42.589 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:31:48.839 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:31:48.842 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:31:48.843 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:32:02.721 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS -> /api/auth/login, Params: []
+
+2025-05-02 18:32:02.721 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:OPTIONS; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:32:02.724 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:32:02.799 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:32:02.799 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:32:02.799 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"b2567c35-bc18-46d7-9d6d-d226d46dbd08","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:32:02.804 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:32:02.805 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:32:02.805 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:36:21.356 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:36:21.359 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:36:21.361 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:36:38.164 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:36:38.166 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:36:38.166 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:37:03.275 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:37:03.278 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:37:03.278 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:37:26.918 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:37:26.919 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:37:26.920 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:37:26.933 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:37:26.936 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:37:26.936 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:37:30.752 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:37:30.753 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:37:30.753 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:37:36.096 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS -> /api/users/current, Params: []
+
+2025-05-02 18:37:36.096 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:OPTIONS; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 18:37:36.101 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:37:36.103 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:37:36.103 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:38:00.486 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: OPTIONS -> /api/auth/login, Params: []
+
+2025-05-02 18:38:00.487 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:OPTIONS; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:38:00.489 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:38:00.564 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:38:00.564 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"2312892148@qq.com","password":"******"}
+2025-05-02 18:38:00.564 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"44424fad-ffde-4c57-9f99-bac07f216fd7","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:38:00.569 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:38:00.570 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:38:00.570 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:39:29.578 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:39:29.581 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:39:29.581 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:40:00.443 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:40:00.446 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:40:00.446 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:41:54.507 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:41:54.510 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:41:54.510 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:43:18.671 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:43:18.673 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:43:18.673 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:43:26.391 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:43:26.393 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:43:26.394 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:43:45.980 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:43:46.061 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:43:46.061 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:43:46.061 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"f563c0de-202a-4a80-aaa0-8320bed2d515","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:43:46.067 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:43:46.068 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:43:46.068 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:46:01.009 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:46:01.010 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:46:01.011 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:46:44.564 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:46:44.568 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:46:44.568 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:47:25.217 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:47:25.220 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:47:25.220 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:47:53.365 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:47:53.368 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:47:53.368 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:48:32.394 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:48:32.396 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:48:32.397 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:48:44.568 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 18:48:44.647 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 18:48:44.647 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 18:48:44.647 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"449a85d2-8876-42aa-b4cc-305255da71df","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 18:48:47.165 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:48:47.166 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:48:47.166 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:48:48.178 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:48:48.178 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:48:48.179 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:52:20.221 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:52:20.224 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:52:20.224 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:52:37.576 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:52:37.578 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:52:37.578 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:52:48.775 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:52:48.777 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:52:48.777 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:53:36.880 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:53:36.885 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:53:36.886 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 18:53:36.932 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 18:53:36.934 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 401.
+
+2025-05-02 18:53:36.934 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 19:01:16.501 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 19:01:28.319 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 19:01:28.707 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 500.
+
+2025-05-02 19:01:28.707 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 19:01:28.707 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"message":"服务器内部错误"}
+2025-05-02 19:15:14.477 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 19:15:14.873 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 500.
+
+2025-05-02 19:15:14.875 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 19:15:14.875 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"message":"服务器内部错误"}
+2025-05-02 19:19:46.329 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 19:19:46.729 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 500.
+
+2025-05-02 19:19:46.731 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 19:19:46.731 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"message":"服务器内部错误"}
+2025-05-02 22:03:17.968 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/user.js]: {"message":"请先登录"}
+2025-05-02 22:17:53.209 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 22:17:53.718 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 22:18:36.248 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 22:22:53.841 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 22:23:04.275 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 22:23:39.151 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 22:23:39.776 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 22:23:53.126 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 22:23:53.533 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 22:23:53.534 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 22:23:53.534 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"48a19415-8f96-4780-bf40-af52ef7a128d","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 22:23:55.558 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:23:55.568 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:23:55.568 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:29:21.520 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:29:21.530 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:29:21.531 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:29:22.140 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:29:22.144 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:29:22.144 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:29:39.662 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 22:29:39.737 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 22:29:39.737 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 22:29:39.737 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"7e5d23ec-e5bf-454c-a233-05c2d54756da","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 22:29:41.756 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:29:41.759 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:29:41.759 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:29:42.305 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:29:42.309 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:29:42.309 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:29:44.677 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/moments, Params: []
+
+2025-05-02 22:29:44.745 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/moments; 状态码:status 200.
+
+2025-05-02 22:29:44.745 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/moments]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 22:29:45.889 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 22:29:45.893 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 22:29:45.893 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 22:29:46.726 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/messages/conversations, Params: []
+
+2025-05-02 22:29:46.732 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/messages/conversations; 状态码:status 500.
+
+2025-05-02 22:29:46.732 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/messages/conversations]: {"message":"服务器内部错误"}
+2025-05-02 22:40:37.443 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/messages/conversations, Params: []
+
+2025-05-02 22:40:37.450 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/messages/conversations; 状态码:status 500.
+
+2025-05-02 22:40:37.450 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/messages/conversations]: {"message":"服务器内部错误"}
+2025-05-02 22:41:17.115 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 22:41:17.118 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 22:41:17.118 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 22:42:52.368 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:42:52.374 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:42:52.375 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:42:52.949 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:42:52.953 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:42:52.954 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:43:47.487 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:43:47.492 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:43:47.493 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:43:47.984 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:43:47.988 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:43:47.989 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:43:55.596 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:43:55.599 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:43:55.599 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:44:48.155 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/request-email-code, Params: []
+
+2025-05-02 22:44:48.159 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/request-email-code; 状态码:status 500.
+
+2025-05-02 22:44:48.159 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"message":"服务器内部错误"}
+2025-05-02 22:45:00.323 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/request-email-code, Params: []
+
+2025-05-02 22:45:00.325 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/request-email-code; 状态码:status 500.
+
+2025-05-02 22:45:00.325 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"message":"服务器内部错误"}
+2025-05-02 22:47:31.017 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:47:31.020 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:47:31.022 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:47:46.173 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/request-email-code, Params: [email=jieyangli091@gmail.com, ]
+
+2025-05-02 22:47:48.161 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/request-email-code; 状态码:status 200.
+
+2025-05-02 22:47:48.162 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"code":200,"message":"操作成功","data":null}
+2025-05-02 22:48:48.854 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/request-email-code, Params: [email=a19970573204@163.com, ]
+
+2025-05-02 22:48:50.127 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/request-email-code; 状态码:status 200.
+
+2025-05-02 22:48:50.127 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"code":200,"message":"操作成功","data":null}
+2025-05-02 22:49:13.541 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/register, Params: []
+
+2025-05-02 22:49:14.193 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/register; 状态码:status 500.
+
+2025-05-02 22:49:14.193 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/register]: {"email":"a19970573204@163.com","verificationCode":"292711","password":"******","nickname":"yyyyk"}
+2025-05-02 22:49:14.193 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/register]: {"message":"服务器内部错误"}
+2025-05-02 22:52:53.382 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:52:53.386 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:52:53.386 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 22:53:05.962 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/request-email-code, Params: [email=a19970573204@163.com, ]
+
+2025-05-02 22:53:07.170 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/request-email-code; 状态码:status 200.
+
+2025-05-02 22:53:07.170 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"code":200,"message":"操作成功","data":null}
+2025-05-02 22:53:29.587 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/register, Params: []
+
+2025-05-02 22:53:29.590 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/register; 状态码:status 500.
+
+2025-05-02 22:53:29.590 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/register]: {"message":"服务器内部错误"}
+2025-05-02 22:54:15.784 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 22:54:15.791 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 22:54:15.791 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:01:15.539 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:01:15.970 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:01:39.371 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/request-email-code, Params: [email=a19970573204@163.com, ]
+
+2025-05-02 23:01:41.321 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/request-email-code; 状态码:status 200.
+
+2025-05-02 23:01:41.322 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/request-email-code]: {"code":200,"message":"验证码已发送","data":null}
+2025-05-02 23:01:58.361 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/register, Params: []
+
+2025-05-02 23:01:58.736 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/register; 状态码:status 200.
+
+2025-05-02 23:01:58.736 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/register]: {"email":"a19970573204@163.com","verificationCode":"310082","password":"******","nickname":"yyyk"}
+2025-05-02 23:01:58.736 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/register]: {"code":200,"message":"操作成功","data":null}
+2025-05-02 23:02:11.642 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:02:11.651 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 400.
+
+2025-05-02 23:02:11.651 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yyyk","password":"******"}
+2025-05-02 23:02:11.651 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"message":"用户不存在"}
+2025-05-02 23:03:19.333 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:03:19.417 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:03:19.417 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"a19970573204","password":"******"}
+2025-05-02 23:03:19.417 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"780db411-8d0c-4d12-a631-844e844cfd30","user":{"id":1918320064541786114,"username":"a19970573204","nickname":"yyyk","avatarUrl":null}}}
+2025-05-02 23:03:21.431 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:03:21.438 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:03:21.438 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1918320064541786114,"username":"a19970573204","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:01:58"}}
+2025-05-02 23:03:22.029 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:03:22.034 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:03:22.034 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1918320064541786114,"username":"a19970573204","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:01:58"}}
+2025-05-02 23:03:24.514 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/messages/conversations, Params: []
+
+2025-05-02 23:03:24.520 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/messages/conversations; 状态码:status 500.
+
+2025-05-02 23:03:24.520 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/messages/conversations]: {"message":"服务器内部错误"}
+2025-05-02 23:03:27.529 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:03:27.538 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:03:27.539 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:03:37.064 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/search, Params: [keyword=yangkun, ]
+
+2025-05-02 23:03:37.070 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/search; 状态码:status 200.
+
+2025-05-02 23:03:37.070 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/search]: {"code":200,"message":"操作成功","data":[{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}]}
+2025-05-02 23:03:38.164 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/request, Params: []
+
+2025-05-02 23:03:38.182 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/request; 状态码:status 400.
+
+2025-05-02 23:03:38.182 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/request]: {"targetUserId":1917901869053915100}
+2025-05-02 23:03:38.182 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/request]: {"message":"目标用户不存在"}
+2025-05-02 23:06:59.320 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:06:59.323 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:06:59.324 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:09:37.673 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:09:37.677 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:09:37.678 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1918320064541786114,"username":"a19970573204","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:01:58"}}
+2025-05-02 23:09:38.337 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:09:38.340 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:09:38.341 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1918320064541786114,"username":"a19970573204","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:01:58"}}
+2025-05-02 23:09:38.909 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:09:38.912 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:09:38.912 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:10:02.781 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:10:02.853 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:10:02.853 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 23:10:02.853 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"3d4e0168-fb92-4c0f-aa4c-44934ce8dad1","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 23:10:04.862 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:10:04.864 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:10:04.864 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:10:05.464 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:10:05.467 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:10:05.468 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:10:08.673 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:10:08.677 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:10:08.677 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:10:19.543 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/search, Params: [keyword=yy, ]
+
+2025-05-02 23:10:19.546 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/search; 状态码:status 200.
+
+2025-05-02 23:10:19.546 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/search]: {"code":200,"message":"操作成功","data":[{"id":1918320064541786114,"username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}]}
+2025-05-02 23:10:30.041 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/request, Params: []
+
+2025-05-02 23:10:30.044 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/request; 状态码:status 400.
+
+2025-05-02 23:10:30.045 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/request]: {"targetUserId":1918320064541786000}
+2025-05-02 23:10:30.045 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/request]: {"message":"目标用户不存在"}
+2025-05-02 23:13:26.033 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:13:26.037 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:13:26.037 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:14:48.289 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:14:48.295 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:14:48.295 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:14:59.686 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:14:59.690 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:14:59.690 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:15:27.905 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:15:27.909 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:15:27.909 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:16:14.322 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:16:14.327 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:16:14.327 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:16:14.949 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:16:14.951 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:16:14.952 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:16:26.479 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:16:26.552 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:16:26.552 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 23:16:26.552 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"e6440089-72f6-4a70-9f84-a336ef4bdc39","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 23:16:28.578 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:16:28.582 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:16:28.582 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:16:29.167 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:16:29.170 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:16:29.170 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:16:31.683 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:16:31.685 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:16:31.685 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:16:40.075 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/requests, Params: []
+
+2025-05-02 23:16:40.078 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/requests; 状态码:status 200.
+
+2025-05-02 23:16:40.078 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/requests]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:16:40.843 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:16:40.846 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:16:40.847 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:16:52.220 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/search, Params: [keyword=yy, ]
+
+2025-05-02 23:16:52.224 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/search; 状态码:status 200.
+
+2025-05-02 23:16:52.224 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/search]: {"code":200,"message":"操作成功","data":[{"id":1918320064541786114,"username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}]}
+2025-05-02 23:16:54.840 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/request, Params: []
+
+2025-05-02 23:16:54.851 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/request; 状态码:status 500.
+
+2025-05-02 23:16:54.851 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/request]: {"targetUserId":"1918320064541786000","message":"你好，我是undefined，请求添加您为好友。"}
+2025-05-02 23:16:54.851 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/request]: {"message":"服务器内部错误"}
+2025-05-02 23:18:38.036 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:18:38.041 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:18:38.041 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:18:58.191 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:18:58.194 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:18:58.194 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:20:18.667 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:20:18.671 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:20:18.671 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:20:48.812 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:20:48.817 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:20:48.817 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:21:20.175 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:21:20.178 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:21:20.178 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:21:20.198 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:21:20.201 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:21:20.201 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:21:30.784 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:21:30.789 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:21:30.789 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:21:31.408 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:21:31.410 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:21:31.410 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:21:41.600 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:21:41.687 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:21:41.688 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 23:21:41.688 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"048e8179-db49-4149-887e-075978805ab2","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 23:21:43.711 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:21:43.713 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:21:43.714 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:21:44.292 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:21:44.297 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:21:44.297 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:21:46.027 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:21:46.031 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:21:46.031 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:21:49.679 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/search, Params: [keyword=yy, ]
+
+2025-05-02 23:21:49.682 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/search; 状态码:status 200.
+
+2025-05-02 23:21:49.683 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/search]: {"code":200,"message":"操作成功","data":[{"id":1918320064541786114,"username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}]}
+2025-05-02 23:21:51.494 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/request, Params: []
+
+2025-05-02 23:21:51.496 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/request; 状态码:status 500.
+
+2025-05-02 23:21:51.496 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/request]: {"targetUserId":"1918320064541786000","message":"你好，我是undefined，请求添加您为好友。"}
+2025-05-02 23:21:51.496 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/request]: {"message":"服务器内部错误"}
+2025-05-02 23:32:32.072 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:32:32.078 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:32:32.079 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:32:50.422 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:32:50.426 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:32:50.426 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:34:24.413 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:34:25.032 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:34:25.113 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:34:38.267 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:34:38.642 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:34:38.642 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 23:34:38.642 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"dc168339-1d36-4a8b-bc7e-cbe751f3886a","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 23:34:40.651 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:34:40.657 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:34:40.658 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:34:41.239 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:34:41.243 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:34:41.243 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:34:42.950 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:34:42.955 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:34:42.956 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:34:47.355 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/search, Params: [keyword=yy, ]
+
+2025-05-02 23:34:47.364 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/search; 状态码:status 200.
+
+2025-05-02 23:34:47.364 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/search]: {"code":200,"message":"操作成功","data":[{"id":1918320064541786114,"username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}]}
+2025-05-02 23:34:50.261 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/request, Params: []
+
+2025-05-02 23:34:50.285 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/request; 状态码:status 400.
+
+2025-05-02 23:34:50.285 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/request]: {"targetUserId":"1918320064541786000","message":"你好，我是undefined，请求添加您为好友。"}
+2025-05-02 23:34:50.285 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/request]: {"message":"目标用户不存在"}
+2025-05-02 23:35:27.867 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/request, Params: []
+
+2025-05-02 23:35:27.870 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/request; 状态码:status 400.
+
+2025-05-02 23:35:27.871 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/request]: {"targetUserId":"1918320064541786000","message":"你好，我是undefined，请求添加您为好友。"}
+2025-05-02 23:35:27.871 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/request]: {"message":"目标用户不存在"}
+2025-05-02 23:38:02.347 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:38:02.351 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:38:02.352 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:38:28.188 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:38:28.192 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:38:28.193 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:39:38.314 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:39:38.319 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:39:38.319 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:40:32.298 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:40:32.303 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:40:32.303 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:40:44.442 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:40:44.521 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:40:44.521 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 23:40:44.521 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"e86f6d84-7c9f-4c57-a502-891d2cc3ab53","user":{"id":1917901869053915137,"username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 23:40:46.538 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:40:46.542 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:40:46.542 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:40:47.133 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:40:47.136 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:40:47.136 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":1917901869053915137,"username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:54:55.318 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:54:55.811 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:54:56.340 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"message":"请先登录"}
+2025-05-02 23:55:09.501 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:55:09.888 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:55:09.889 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yangkun","password":"******"}
+2025-05-02 23:55:09.889 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"108b8858-d596-453f-a5b2-d2fd7508a6db","user":{"id":"1917901869053915137","username":"yangkun","nickname":"yangkun","avatarUrl":null}}}
+2025-05-02 23:55:11.926 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:55:11.935 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:55:11.936 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1917901869053915137","username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:55:12.492 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:55:12.497 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:55:12.498 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1917901869053915137","username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:55:20.563 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:55:20.571 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:55:20.571 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:55:23.768 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/search, Params: [keyword=yy, ]
+
+2025-05-02 23:55:23.779 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/search; 状态码:status 200.
+
+2025-05-02 23:55:23.779 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/search]: {"code":200,"message":"操作成功","data":[{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}]}
+2025-05-02 23:55:25.634 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/request, Params: []
+
+2025-05-02 23:55:25.962 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/request; 状态码:status 200.
+
+2025-05-02 23:55:25.963 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/request]: {"targetUserId":"1918320064541786114","message":"你好，我是undefined，请求添加您为好友。"}
+2025-05-02 23:55:25.963 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/request]: {"code":200,"message":"操作成功","data":{"id":"1918333515456638978","userId1":"1917901869053915137","userId2":"1918320064541786114","status":"pending","createdAt":null,"message":null,"senderUsername":null,"senderNickname":null,"senderAvatarUrl":null}}
+2025-05-02 23:55:37.686 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:55:37.691 [http-nio-8080-exec-7] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:55:37.691 [http-nio-8080-exec-7] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1917901869053915137","username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}}
+2025-05-02 23:55:49.716 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/auth/login, Params: []
+
+2025-05-02 23:55:49.788 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/auth/login; 状态码:status 200.
+
+2025-05-02 23:55:49.788 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/auth/login]: {"loginIdentifier":"yy","password":"******"}
+2025-05-02 23:55:49.788 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/auth/login]: {"code":200,"message":"操作成功","data":{"token":"2786de6b-d4f6-4820-a17f-ae085d7f7c96","user":{"id":"1918320064541786114","username":"yy","nickname":"yyyk","avatarUrl":null}}}
+2025-05-02 23:55:51.811 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:55:51.814 [http-nio-8080-exec-1] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:55:51.814 [http-nio-8080-exec-1] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:55:52.351 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:55:52.355 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:55:52.356 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:55:53.579 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:55:53.582 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:55:53.582 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:55:56.633 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/requests, Params: []
+
+2025-05-02 23:55:56.647 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/requests; 状态码:status 200.
+
+2025-05-02 23:55:56.648 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/requests]: {"code":200,"message":"操作成功","data":[{"id":"1918333515456638978","userId1":"1917901869053915137","userId2":"1918320064541786114","status":"pending","createdAt":"2025-05-02T23:55:25","message":"你好，我是undefined，请求添加您为好友。","senderUsername":"yangkun","senderNickname":"yangkun","senderAvatarUrl":null}]}
+2025-05-02 23:55:58.388 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: POST -> /api/friendships/handle, Params: []
+
+2025-05-02 23:55:58.403 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:POST; 路径:/api/friendships/handle; 状态码:status 200.
+
+2025-05-02 23:55:58.403 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/friendships/handle]: {"requestId":"1918333515456638978","action":"accept"}
+2025-05-02 23:55:58.403 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/handle]: {"code":200,"message":"操作成功","data":{"id":"1918333515456638978","userId1":"1917901869053915137","userId2":"1918320064541786114","status":"accepted","createdAt":"2025-05-02T23:55:25","message":null,"senderUsername":null,"senderNickname":null,"senderAvatarUrl":null}}
+2025-05-02 23:55:58.408 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/requests, Params: []
+
+2025-05-02 23:55:58.412 [http-nio-8080-exec-10] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/requests; 状态码:status 200.
+
+2025-05-02 23:55:58.413 [http-nio-8080-exec-10] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/requests]: {"code":200,"message":"操作成功","data":[]}
+2025-05-02 23:55:58.419 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:55:58.427 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:55:58.427 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[{"id":"1917901869053915137","username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}]}
+2025-05-02 23:56:04.518 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:56:04.523 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:56:04.523 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:56:05.003 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:56:05.013 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:56:05.014 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[{"id":"1917901869053915137","username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}]}
+2025-05-02 23:56:08.014 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:56:08.017 [http-nio-8080-exec-3] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:56:08.017 [http-nio-8080-exec-3] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:56:08.578 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/friendships/list, Params: []
+
+2025-05-02 23:56:08.586 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/friendships/list; 状态码:status 200.
+
+2025-05-02 23:56:08.586 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/friendships/list]: {"code":200,"message":"操作成功","data":[{"id":"1917901869053915137","username":"yangkun","passwordHash":"$2a$10$jGectLRbs8FecDoolmXfAuJPG/fDrbdiW3J8Thl65MyfYVGJOVLm2","email":"2312892148@qq.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-01T19:20:13","updatedAt":"2025-05-01T19:20:13"}]}
+2025-05-02 23:56:14.379 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:56:14.382 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:56:14.382 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yyyk","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:56:59.720 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - ===> Request: PUT -> /api/users/update, Params: []
+
+2025-05-02 23:56:59.730 [http-nio-8080-exec-9] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:PUT; 路径:/api/users/update; 状态码:status 200.
+
+2025-05-02 23:56:59.731 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/users/update]: {"nickname":"yangkun","signature":"我是杨坤，我拿粑粑做蛋挞","gender":""}
+2025-05-02 23:56:59.731 [http-nio-8080-exec-9] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/update]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:56:59.738 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:56:59.741 [http-nio-8080-exec-2] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:56:59.742 [http-nio-8080-exec-2] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:57:04.165 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:57:04.170 [http-nio-8080-exec-5] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:57:04.170 [http-nio-8080-exec-5] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:57:04.673 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:57:04.678 [http-nio-8080-exec-4] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:57:04.680 [http-nio-8080-exec-4] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:57:28.534 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - ===> Request: PUT -> /api/users/update, Params: []
+
+2025-05-02 23:57:28.538 [http-nio-8080-exec-6] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:PUT; 路径:/api/users/update; 状态码:status 200.
+
+2025-05-02 23:57:28.539 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - ===> Request Body [/api/users/update]: {"nickname":"yangkun","signature":"aaa","gender":""}
+2025-05-02 23:57:28.539 [http-nio-8080-exec-6] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/update]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}
+2025-05-02 23:57:28.546 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - ===> Request: GET -> /api/users/current, Params: []
+
+2025-05-02 23:57:28.549 [http-nio-8080-exec-8] INFO  c.e.i.config.LoggingInterceptor - <=== Response  ->  请求方法:GET; 路径:/api/users/current; 状态码:status 200.
+
+2025-05-02 23:57:28.549 [http-nio-8080-exec-8] INFO  c.e.i.c.RequestResponseLoggingFilter - <=== Response Body [/api/users/current]: {"code":200,"message":"操作成功","data":{"id":"1918320064541786114","username":"yy","passwordHash":"$2a$10$qa6gaK9vIcrQKtGkzYWbuOBsyPATZ5cQF5an7HSKJPioElm9y45fy","email":"a19970573204@163.com","nickname":"yangkun","avatarUrl":null,"bio":null,"createdAt":"2025-05-02T23:01:58","updatedAt":"2025-05-02T23:09:56"}}

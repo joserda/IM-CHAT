@@ -1,0 +1,109 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+
+# Netty WebSocket
+netty:
+  websocket:
+    port: 8888
+    path: /ws
+
+spring:
+  application:
+    name: IM-backend
+
+  #  文件上传配置
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 20MB
+
+  # 数据库配置
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/im-sys?serverTimezone=Asia/Shanghai&useUnicode=true&characterEncoding=utf-8&allowPublicKeyRetrieval=true&useSSL=false
+    username: root
+    password: 123456
+
+  # Redis配置
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password: ""
+      database: 0
+      timeout: 10000
+      lettuce:
+        pool:
+          max-active: 8
+          max-wait: -1
+          max-idle: 8
+          min-idle: 0
+
+  # 邮件服务器配置
+  mail:
+    host: smtp.qq.com
+    port: 587
+    username: 2312892148@qq.com
+    password: tqospoouhhzgdjac
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+# MyBatis-Plus配置
+mybatis-plus:
+  global-config:
+    db-config:
+      # 使用雪花算法生成ID
+      id-type: assign_id
+      # 逻辑删除字段
+      logic-delete-field: deleted
+      # 逻辑删除值
+      logic-delete-value: 1
+      # 逻辑未删除值
+      logic-not-delete-value: 0
+  configuration:
+    # 驼峰命名转换
+    map-underscore-to-camel-case: true
+    # 打印SQL日志（开发环境可以打开）
+#    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+# Sa-Token配置
+sa-token:
+  # token名称
+  token-name: Authorization
+  # token有效期（单位：秒）
+  timeout: 2592000
+  # token临时有效期（单位：秒）- 增加活动超时时间
+  active-timeout: 1209600
+  # 是否允许同一账号并发登录
+  is-concurrent: true
+  # 在多人登录同一账号时，是否共用一个token
+  is-share: false
+  # 是否输出操作日志 - 开启调试
+  is-log: true
+  # jwt秘钥
+  jwt-secret-key: "yangkunisajoker"
+
+# 阿里云OSS配置
+aliyun:
+  oss:
+    endpoint: ${OSS_ENDPOINT}
+    accessKeyId: ${OSS_ACCESS_KEY_ID}
+    accessKeySecret: ${OSS_ACCESS_KEY_SECRET}
+    bucketName: ${OSS_BUCKET_NAME}
+    dir:
+      avatar: avatars/
+      group-avatar: group-avatars/
+      attachments: attachments/
+      private-chat-files: private-chat-files/
+      group-chat-files: group-chat-files/
+
+
+
+

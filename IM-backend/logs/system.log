@@ -1,0 +1,146 @@
+2025-05-17 17:46:28.732 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-17 17:46:28.777 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 22168 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-17 17:46:28.777 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-17 17:46:30.428 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-17 17:46:30.433 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-17 17:46:30.473 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 21 ms. Found 0 Redis repository interfaces.
+2025-05-17 17:46:31.118 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-17 17:46:31.133 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-17 17:46:31.133 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-17 17:46:31.133 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-17 17:46:31.192 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-17 17:46:31.192 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2376 ms
+2025-05-17 17:46:32.405 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-17 17:46:32.883 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-17 17:46:32.892 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-17 17:46:32.902 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 4.659 seconds (process running for 6.225)
+2025-05-17 18:04:00.283 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-17 18:04:00.302 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-17 18:04:00.325 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-17 18:09:42.132 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-17 18:09:42.173 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 8992 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-17 18:09:42.174 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-17 18:09:43.631 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-17 18:09:43.634 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-17 18:09:43.668 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2025-05-17 18:09:44.271 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-17 18:09:44.284 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-17 18:09:44.285 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-17 18:09:44.285 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-17 18:09:44.335 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-17 18:09:44.335 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2126 ms
+2025-05-17 18:09:45.558 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-17 18:09:46.056 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-17 18:09:46.065 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-17 18:09:46.074 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 4.507 seconds (process running for 10.632)
+2025-05-17 18:11:51.755 [nioEventLoopGroup-5-1] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:50147
+2025-05-17 18:11:51.789 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-17 18:11:51.790 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-17 18:11:51.791 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2025-05-17 18:11:51.877 [http-nio-8080-exec-5] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：a55a5f13-27e1-4d98-8c50-4f7f8a3295af
+2025-05-17 18:11:52.115 [http-nio-8080-exec-4] WARN  c.e.i.common.GlobalExceptionHandler - 未登录异常: token 无效：a55a5f13-27e1-4d98-8c50-4f7f8a3295af
+2025-05-17 18:11:57.859 [nioEventLoopGroup-5-1] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:50147
+2025-05-17 18:12:15.327 [http-nio-8080-exec-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-17 18:12:15.520 [http-nio-8080-exec-7] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@23fa3832
+2025-05-17 18:12:15.526 [http-nio-8080-exec-7] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-17 18:12:15.660 [http-nio-8080-exec-7] WARN  c.e.i.common.GlobalExceptionHandler - 业务异常: 密码错误
+2025-05-17 18:12:23.004 [http-nio-8080-exec-9] WARN  c.e.i.common.GlobalExceptionHandler - 业务异常: 密码错误
+2025-05-17 18:12:52.441 [http-nio-8080-exec-1] WARN  c.e.i.common.GlobalExceptionHandler - 业务异常: 密码错误
+2025-05-17 18:13:20.047 [http-nio-8080-exec-3] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-17 18:13:21.401 [nioEventLoopGroup-5-2] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端连接：/[0:0:0:0:0:0:0:1]:50317
+2025-05-17 18:13:24.742 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 18:13:34.746 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 18:13:37.062 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-17 18:13:47.204 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-17 18:13:57.208 [http-nio-8080-exec-9] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-17 18:14:07.195 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 5 group messages as read for user 1918320064541786114 in group 1918919216346796033
+2025-05-17 18:14:15.188 [http-nio-8080-exec-3] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918489510296276994
+2025-05-17 18:14:19.329 [http-nio-8080-exec-6] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-17 18:14:29.333 [http-nio-8080-exec-10] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-17 18:14:39.321 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-17 18:14:49.325 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 15 private messages as read for user 1918320064541786114 from 1917901869053915137
+2025-05-17 18:14:55.412 [nioEventLoopGroup-5-2] INFO  c.e.i.netty.NettyWebSocketHandler - 客户端断开连接：/[0:0:0:0:0:0:0:1]:50317
+2025-05-17 18:15:03.307 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-17 18:15:03.323 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-17 18:15:03.323 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-17 18:15:03.339 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-17 18:15:03.339 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2025-05-17 19:09:12.637 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.2.Final
+2025-05-17 19:09:12.674 [main] INFO  c.e.imbackend.ImBackendApplication - Starting ImBackendApplication using Java 21.0.5 with PID 7552 (C:\Users\23128\Desktop\IM-platform\IM-backend\target\classes started by 23128 in C:\Users\23128\Desktop\IM-platform\IM-backend)
+2025-05-17 19:09:12.675 [main] INFO  c.e.imbackend.ImBackendApplication - No active profile set, falling back to 1 default profile: "default"
+2025-05-17 19:09:14.338 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2025-05-17 19:09:14.340 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2025-05-17 19:09:14.369 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2025-05-17 19:09:14.881 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2025-05-17 19:09:14.894 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2025-05-17 19:09:14.895 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2025-05-17 19:09:14.895 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.40]
+2025-05-17 19:09:14.947 [main] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring embedded WebApplicationContext
+2025-05-17 19:09:14.948 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2233 ms
+2025-05-17 19:09:15.945 [main] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器启动成功，端口：8888
+2025-05-17 19:09:16.340 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2025-05-17 19:09:16.349 [main] INFO  o.s.b.w.e.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2025-05-17 19:09:16.355 [main] INFO  c.e.imbackend.ImBackendApplication - Started ImBackendApplication in 4.178 seconds (process running for 11.511)
+2025-05-17 19:13:07.960 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-05-17 19:13:07.960 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2025-05-17 19:13:07.960 [http-nio-8080-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 0 ms
+2025-05-17 19:13:08.135 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2025-05-17 19:13:08.278 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@33d8e4fb
+2025-05-17 19:13:08.278 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2025-05-17 19:13:08.460 [http-nio-8080-exec-1] INFO  c.e.i.service.impl.UserServiceImpl - 用户登录成功: yy
+2025-05-17 19:14:18.866 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-17 19:14:18.866 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-17 19:14:18.882 [http-nio-8080-exec-7] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-17 19:14:52.236 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-17 19:14:52.236 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-17 19:14:52.256 [http-nio-8080-exec-5] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-17 19:15:02.359 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 请求获取动态详情，动态ID: 1918927609597890562
+2025-05-17 19:15:02.359 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 当前用户ID: 1918320064541786114
+2025-05-17 19:15:02.373 [http-nio-8080-exec-2] INFO  c.e.i.controller.MomentController - 成功获取动态详情, 动态ID: 1918927609597890562
+2025-05-17 19:16:35.861 [http-nio-8080-exec-8] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:16:45.879 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:16:55.877 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:17:05.884 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:17:15.906 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:17:25.901 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:17:35.918 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:17:45.924 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:17:55.927 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:18:05.941 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:18:15.937 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:18:25.947 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:18:35.975 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:18:45.957 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:18:55.969 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:19:05.976 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:19:15.981 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:19:26.000 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:19:35.993 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:19:46.008 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:19:56.004 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:20:06.011 [http-nio-8080-exec-7] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:20:16.020 [http-nio-8080-exec-1] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:20:26.026 [http-nio-8080-exec-4] INFO  c.e.i.s.impl.MessageReadServiceImpl - Marked 2 group messages as read for user 1918320064541786114 in group 1918906192022044673
+2025-05-17 19:27:47.141 [lettuce-nioEventLoop-6-1] INFO  i.l.core.protocol.CommandHandler - null Unexpected exception during request: java.net.SocketException: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:255)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:357)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2025-05-17 19:27:47.192 [lettuce-eventExecutorLoop-1-1] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/127.0.0.1:6379
+2025-05-17 19:27:47.208 [lettuce-nioEventLoop-6-2] WARN  i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2025-05-17 19:27:50.775 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2025-05-17 19:27:50.788 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2025-05-17 19:27:50.820 [SpringApplicationShutdownHook] INFO  c.e.i.netty.NettyWebSocketServer - WebSocket服务器已关闭
+2025-05-17 19:27:50.822 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2025-05-17 19:27:50.837 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IM 聊天 App - 发布动态</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: "Helvetica Neue", sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #f4f4fc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* 顶部导航栏 */
+    .navbar {
+      background-color: white;
+      padding: 16px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+      z-index: 1000;
+    }
+
+    .nav-left,
+    .nav-right {
+      font-size: 16px;
+      color: #a691ff;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .nav-left:hover,
+    .nav-right:hover {
+      opacity: 0.8;
+    }
+
+    .nav-title {
+      flex: 1;
+      text-align: center;
+      font-size: 18px;
+      color: #333;
+    }
+
+    /* 表单区域 */
+    .publish-form {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      background-color: white;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    label.form-label {
+      display: block;
+      font-size: 15px;
+      font-weight: 500;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    textarea.content-input {
+      width: 100%;
+      height: 120px;
+      padding: 12px 14px;
+      font-size: 15px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      outline: none;
+      resize: vertical;
+      background-color: #f9f9ff;
+      margin-bottom: 20px;
+    }
+
+    textarea:focus {
+      border-color: #a691ff;
+      box-shadow: 0 0 0 2px rgba(166, 145, 255, 0.2);
+    }
+
+    /* 图片上传区域 */
+    .image-upload {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .image-preview {
+      width: 80px;
+      height: 80px;
+      border-radius: 10px;
+      position: relative;
+      background-size: cover;
+      background-position: center;
+      background-color: #eee;
+    }
+
+    .image-preview.removeable::after {
+      content: '×';
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: red;
+      color: white;
+      border-radius: 50%;
+      font-size: 20px;
+      width: 24px;
+      height: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .image-add {
+      width: 80px;
+      height: 80px;
+      border: 2px dashed #ccc;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      color: #aaa;
+      cursor: pointer;
+      transition: color 0.2s ease;
+    }
+
+    .image-add:hover {
+      color: #8e76e5;
+    }
+
+    /* 权限设置 */
+    .privacy-setting {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 12px 0;
+    }
+
+    .privacy-label {
+      font-size: 15px;
+      color: #555;
+    }
+
+    select.privacy-select {
+      padding: 8px 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+      appearance: none;
+      background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23888' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 8px center;
+      background-size: 12px;
+      padding-right: 30px;
+    }
+
+    /* 底部按钮 */
+    .bottom-actions {
+      padding: 16px 20px;
+      background: white;
+      border-top: 1px solid #eee;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 14px;
+      font-size: 16px;
+      color: white;
+      background-color: #a691ff;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .submit-btn:hover {
+      background-color: #8e76e5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="navbar">
+  <div class="nav-left" onclick="goBack()">← 返回</div>
+  <div class="nav-title">发布动态</div>
+  <div class="nav-right disabled">草稿</div>
+</div>
+
+<!-- 发布表单 -->
+<form class="publish-form">
+  <div class="form-group">
+    <label for="content" class="form-label">写点什么...</label>
+    <textarea id="content" class="content-input" placeholder="分享你的生活..."></textarea>
+  </div>
+
+  <!-- 图片上传 -->
+  <div class="form-group">
+    <label class="form-label">添加图片</label>
+    <div class="image-upload" id="imageUploadContainer">
+      <div class="image-add" title="点击添加图片" onclick="addImage()">➕</div>
+    </div>
+  </div>
+
+  <!-- 隐私设置 -->
+  <div class="privacy-setting">
+    <span class="privacy-label">谁可以看</span>
+    <select class="privacy-select">
+      <option value="public">公开</option>
+      <option value="friends">仅好友可见</option>
+      <option value="private">仅自己可见</option>
+    </select>
+  </div>
+</form>
+
+<!-- 底部发布按钮 -->
+<div class="bottom-actions">
+  <button class="submit-btn" onclick="publishMoment()">发布</button>
+</div>
+
+<script>
+  function goBack() {
+    window.history.back();
+  }
+
+  function addImage() {
+    const container = document.getElementById('imageUploadContainer');
+    
+    if (container.querySelectorAll('.image-preview').length >= 9) {
+      alert('最多上传 9 张图片');
+      return;
+    }
+
+    const input = document.createElement('input');
+    input.type = 'file';
+    input.accept = 'image/*';
+    input.style.display = 'none';
+    input.addEventListener('change', () => {
+      const file = input.files[0];
+      if (file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+          const imgDiv = document.createElement('div');
+          imgDiv.className = 'image-preview removeable';
+          imgDiv.style.backgroundImage = `url('${e.target.result}')`;
+          imgDiv.onclick = () => imgDiv.remove();
+          container.insertBefore(imgDiv, container.querySelector('.image-add'));
+        };
+        reader.readAsDataURL(file);
+      }
+    });
+
+    input.click(); // 触发文件选择器
+  }
+
+  function publishMoment() {
+    const content = document.querySelector('#content').value.trim();
+    const images = document.querySelectorAll('.image-preview');
+    if (!content && images.length === 0) {
+      alert('请填写内容或添加图片后再发布');
+      return;
+    }
+    alert('动态已成功发布！');
+    // 实际开发中可跳转至 moments.html
+    // window.location.href = 'moments.html';
+  }
+</script>
+
+</body>
+</html>
